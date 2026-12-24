@@ -1,12 +1,15 @@
 """Shared catalog, recipe and cost presentation."""
 
+from base64 import b64encode
 from decimal import Decimal
+from functools import lru_cache
+from pathlib import Path
 from string import punctuation
 
 import streamlit as st
 
 from src.recommendation.budget import Cost
-from src.recommendation.repository import Recipe
+from src.recommendation.repository import MEALS, Recipe
 from src.ui.state import Workspace
 
 MEAL_ICON = {
@@ -15,6 +18,33 @@ MEAL_ICON = {
     "dinner": ":material/dinner_dining:",
 }
 MARKDOWN_ESCAPES = str.maketrans({char: "\\" + char for char in punctuation})
+RECIPE_PHOTOS = Path(__file__).resolve().parents[2] / "assets" / "recipes"
+
+
+@lru_cache(maxsize=len(MEALS))
+def _recipe_photo(meal: str) -> str:
+    try:
+        return b64encode((RECIPE_PHOTOS / f"{meal}.webp").read_bytes()).decode("ascii")
+    except FileNotFoundError:
+        return ""
+
+
+def recipe_photo(meal: str, *, detail: bool = False) -> None:
+    if meal not in MEALS:
+        return
+    if photo := _recipe_photo(meal):
+        layout = " recipe-mark-detail" if detail else ""
+        label = f"Illustrative {meal} photo"
+        st.html(f'<div class="recipe-mark {meal}{layout}">'
+                f'<img src="data:image/webp;base64,{photo}" alt="{label}" title="{label}">'
+                '</div>')
+        if detail:
+            if meal == "dinner":
+                label += (" · [Sabah HAANA](https://commons.wikimedia.org/wiki/File:Couscous_avec_l%C3%A9gumes.jpg)"
+                          " · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · Resized")
+            st.caption(label)
+    elif not detail:
+        st.html(f'<div class="recipe-mark {meal}" aria-hidden="true"></div>')
 
 
 def plain_markdown(text: str) -> str:
@@ -59,7 +89,7 @@ def open_recipe(workspace: Workspace, recipe_id: str) -> None:
 def recipe_card(workspace: Workspace, recipe: Recipe, key: str, *,
                 servings: int | None = None, cost: Cost | None = None) -> None:
     with st.container(key=f"recipe_card_{key}", border=True):
-        st.html(f'<div class="recipe-mark {recipe.meal}" aria-hidden="true"></div>')
+        recipe_photo(recipe.meal)
         st.caption(recipe_metadata(recipe, servings or recipe.servings))
         st.markdown(f"**{recipe.title}**")
         diets = diet_text(recipe)

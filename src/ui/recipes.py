@@ -5,7 +5,7 @@ import streamlit as st
 from src.recommendation.budget import documented_prices, estimate_cost
 from src.recommendation.repository import Recipe, load_catalog
 from src.ui.backend import search_recipes
-from src.ui.components import cost_text, diet_text, quantity_text, recipe_card, recipe_metadata
+from src.ui.components import cost_text, diet_text, quantity_text, recipe_card, recipe_metadata, recipe_photo
 from src.ui.navigation import navigate
 from src.ui.state import Workspace
 
@@ -65,6 +65,7 @@ def _details(workspace: Workspace, recipe: Recipe) -> None:
         if diets := diet_text(recipe):
             meta += f" · {diets}"
         st.caption(meta)
+        recipe_photo(recipe.meal, detail=True)
         st.divider()
         ingredients, preparation = st.columns((2, 3), gap="large")
         with ingredients:
