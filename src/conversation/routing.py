@@ -37,6 +37,38 @@ PREFERENCE = re.compile(
 )
 
 
+FRENCH = r"(?:french|frensh|frenh|frech|franch|frenhc|frenchh|fran[cç]ais)"
+LANGUAGE_QUESTION = re.compile(
+    rf"{FRENCH}(?: language)?(?: support)?|"
+    rf"(?:(?:do|can|could|will|would) you )?(?:please )?"
+    rf"(?:speak|speek|speack|talk|answer|reply|respond|write|help|switch|support|understand)"
+    rf" (?:me )?(?:(?:in|to) )?{FRENCH}(?: please)?|"
+    rf"is {FRENCH} supported|do you (?:have|offer) {FRENCH} (?:language )?support|"
+    r"(?:what|which) languages? (?:do you (?:speak|support)|are supported)|"
+    rf"(?:est-ce que )?(?:parlez[- ]vous|parles[- ]tu|tu parles|vous parlez|"
+    rf"(?:r[eé]ponds?|r[eé]pondez) en) (?:le )?{FRENCH}"
+)
+VAGUE_REQUEST = re.compile(
+    r"(?:(?:can|could) you )?(?:give me something|suggest something|something|"
+    r"anything|surprise me|(?:give me |suggest )?a recipe or a (?:weekly )?meal plan)"
+    r"(?: please)?"
+)
+
+
+def small_talk_action(text: str) -> str | None:
+    if re.fullmatch(
+        r"(?:hello|hi|hey)(?: there)?|bonjour|salam|good (?:morning|afternoon|evening)",
+        text,
+    ):
+        return "greeting"
+    if re.fullmatch(r"(?:(?:can|could) you )?(?:who are you|what are you|"
+                    r"tell me (?:a (?:bit|little) )?about yourself|introduce yourself)(?: please)?", text):
+        return "identity"
+    if LANGUAGE_QUESTION.fullmatch(text):
+        return "language"
+    return None
+
+
 def explicit_action(text: str, *, has_plan: bool) -> str | None:
     if EDIT.search(text) and (has_plan or re.search(r"\b(?:plan|menu|slot)\b", text)):
         if re.search(r"\b(?:plan|menu|slot|monday|tuesday|wednesday|thursday|friday|"
@@ -51,14 +83,18 @@ def explicit_action(text: str, *, has_plan: bool) -> str | None:
         return "nutrition"
     if WEEK.search(text) and not re.search(r"\b(?:budget|prices?)\s+per week\b", text):
         return "week"
+    if (DIRECT.search(text) or text.startswith(("random ", "a random "))) and re.search(
+        r"\brandom (?:[\w-]+ ){0,3}recipes?\b", text,
+    ):
+        return "random_recipe"
+    if re.fullmatch(r"(?:one |a )?recipe(?:,? please)?", text):
+        return "recipes"
     if DIRECT.search(text) and SCOPE.search(text):
         return "recipes"
     if re.search(r"^\s*(?:(?:what(?:'s| is) )?my )?(?:cost|prices?)\b", text):
         return "budget"
     if re.fullmatch(r"[+-]?\d+(?:[.,]\d+)?\s*(?:mad|dirhams?)\s+(?:per|a|each)\s+(?:meal|week)", text):
         return "budget"
-    if re.search(r"^(?:hello|hi|hey|salam|good (?:morning|afternoon|evening))\b[.!? ]*$", text):
-        return "greeting"
     if re.search(r"^(?:bye|goodbye|see you|thanks,? bye|good night)[.!? ]*$", text):
         return "goodbye"
     if re.search(r"\b(?:help|how (?:does|do) (?:this|i) use|what can you do|"

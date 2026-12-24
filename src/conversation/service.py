@@ -2,12 +2,15 @@
 
 import re
 from dataclasses import replace
+from random import choice
 from typing import Callable
 
 from src.ai.preprocessing import normalize_text
 from src.conversation.entities import extract
 from src.conversation.responses import Response
-from src.conversation.routing import OUTSIDE, PREFERENCE, SCOPE, explicit_action, model_action
+from src.conversation.routing import (
+    OUTSIDE, PREFERENCE, SCOPE, VAGUE_REQUEST, explicit_action, model_action, small_talk_action,
+)
 from src.conversation.state import PendingChange, Session
 from src.planning.weekly import DAYS, build_week, plan_ingredients, replace_meal
 from src.recommendation.budget import base_unit, documented_prices
@@ -19,6 +22,13 @@ HELP = (
     "exclude, pantry ingredients and a MAD budget. Example: 'Suggest a vegetarian dinner "
     "for 3 under 50 MAD.' Say 'reset' to clear the session."
 )
+OUT_OF_SCOPE = (
+    "I help with cooking and meal planning. Try 'Suggest a quick dinner' or "
+    "'Build a vegetarian meal plan for the week.'"
+)
+CLARIFY = "Would you like one recipe or a seven-day meal plan?"
+INGREDIENT_QUESTION = "What ingredients do you have? You can separate them with commas."
+BUDGET_QUESTION = "How much would you like to spend per meal, in MAD?"
 PRICE_HELP = "Enter prices as 'prices: ingredient = amount MAD / quantity unit'."
 CONFIRM = {"yes", "confirm", "yes please", "apply", "apply it", "go ahead", "yes do it"}
 CANCEL = {"cancel", "no", "never mind", "nevermind", "cancel change", "cancel that",
@@ -44,6 +54,19 @@ def _message(state: Session, kind: str, text: str, **kwargs) -> Response:
     if state.preferences.allergies and ALLERGEN_NOTE not in text:
         text = f"{text} {ALLERGEN_NOTE}"
     return Response(kind, text, **kwargs)
+
+
+def _clarification_prompt(state: Session) -> str:
+    if state.awaiting == "ingredients":
+        return INGREDIENT_QUESTION
+    if state.awaiting == "meal_budget":
+        return BUDGET_QUESTION
+    if state.focus == "recipes":
+        return ("What should I change about the recipe suggestions? "
+                "You can specify ingredients, servings or diet.")
+    if state.focus == "week":
+        return "Would you like to replace a meal in your plan or build a new weekly menu?"
+    return CLARIFY
 
 
 class Chatbot:
@@ -90,11 +113,17 @@ class Chatbot:
                 message = "Pending change cancelled."
             return _message(session, "help", message), replace(session, pending=None, awaiting=None)
         if OUTSIDE.search(text):
-            return _message(session, "unsupported", "I can help with recipes, meal plans and MAD estimates."), session
+            return _message(session, "unsupported", OUT_OF_SCOPE), session
+        if action := small_talk_action(text):
+            reply, _ = self._respond(action, session)
+            return replace(reply, route="explicit"), session
         if session.pending and not session.unresolved_allergy:
             return self._edit(text, session)
         if text in CONFIRM:
             return _message(session, "clarification", "There is no pending change to confirm."), session
+
+        if not session.unresolved_allergy and VAGUE_REQUEST.fullmatch(text):
+            return _message(session, "clarification", _clarification_prompt(session)), session
 
         model_text = text
         contextual_action = None
@@ -102,10 +131,8 @@ class Chatbot:
             if text in {"budget meals", "use my ingredients"}:
                 diagnostics, _ = self._predict(text)
                 budget_prompt = text == "budget meals"
-                question = ("How much would you like to spend per meal, in MAD?" if budget_prompt
-                            else "What ingredients do you have? You can separate them with commas.")
                 updated = replace(session, awaiting="meal_budget" if budget_prompt else "ingredients")
-                return _message(updated, "clarification", question, **diagnostics), updated
+                return _message(updated, "clarification", _clarification_prompt(updated), **diagnostics), updated
             if session.awaiting == "meal_budget" and (amount := re.fullmatch(
                 r"([+-]?\d+(?:[.,]\d+)?)\s*(?:mad|dirhams?)?(?:\s+(?:per|a) meal)?", text,
             )):
@@ -139,12 +166,12 @@ class Chatbot:
         if session.unresolved_allergy and not entities.allergy_named:
             return _message(session, "clarification", "Name an allergen the catalog can screen "
                             f"before asking for meals, or reset to clear this session. {ALLERGEN_NOTE}"), session
-        if not (action or SCOPE.search(text) or entities.changed or session.focus):
-            return _message(session, "unsupported", "I can help with recipes, meal plans and MAD estimates."), session
         if not (action or SCOPE.search(text) or entities.changed):
-            return _message(session, "clarification", "Please specify a meal, ingredient or plan request."), session
+            if session.awaiting or session.focus:
+                return _message(session, "clarification", _clarification_prompt(session)), session
+            return _message(session, "unsupported", OUT_OF_SCOPE), session
         diagnostics, prediction = self._predict(model_text)
-        if entities.duration is not None and action in {None, "recipes"}:
+        if entities.duration is not None and action in {None, "recipes", "random_recipe"}:
             action = "week"
         if action == "week" and re.search(
             r"\b(?:only|just)\s+(?:breakfast|lunch|dinner)\b|"
@@ -164,8 +191,7 @@ class Chatbot:
             route = "context"
         if action is None:
             kind = "error" if diagnostics["model_unavailable"] else "clarification"
-            prompt = "I couldn't determine the request. Would you like a recipe, a weekly plan or budget help?"
-            return _message(session, kind, prompt, **diagnostics), session
+            return _message(session, kind, _clarification_prompt(session), **diagnostics), session
 
         price_table = {(p.ingredient, base_unit(p.unit)[0]): p for p in session.prices}
         for price in entities.prices:
@@ -179,20 +205,28 @@ class Chatbot:
         return replace(reply, **diagnostics, route=route), updated
 
     def _respond(self, action: str, state: Session) -> tuple[Response, Session]:
-        if action == "recipes":
+        if action in {"recipes", "random_recipe"}:
             state = replace(state, focus="recipes")
-            result = recommend(self.catalog, state.preferences, self._prices(state))
+            random_recipe = action == "random_recipe"
+            result = recommend(
+                self.catalog, state.preferences, self._prices(state),
+                limit=len(self.catalog.recipes) if random_recipe else 3,
+            )
             if result.options:
-                text = f"Found {len(result.options)} compatible recipe option(s). "
-                if state.preferences.budget:
-                    text += _cost_text(result.options[0].cost) + " The estimates are within the meal budget."
+                options = result.options
+                if random_recipe:
+                    options = (choice(options),)
+                    text = f"Try {options[0].recipe.title}. "
                 else:
-                    text += _cost_text(result.options[0].cost)
-                return _message(state, "recipes", text, recommendations=result.options), state
+                    text = f"Found {len(options)} compatible recipe option(s). "
+                text += _cost_text(options[0].cost)
+                if state.preferences.budget:
+                    text += " The estimates are within the meal budget."
+                return _message(state, "recipes", text, recommendations=options), state
             if result.unverified:
                 names = ", ".join(result.unverified[0].cost.missing)
                 return _message(state, "budget", f"{result.reason} The first option needs prices for {names}. "
-                                f"{PRICE_HELP}", unverified=result.unverified), state
+                                f"{PRICE_HELP}", unverified=result.unverified[:3]), state
             return _message(state, "budget" if state.preferences.budget else "recipes", result.reason), state
         if action == "week":
             plan = build_week(self.catalog, state.preferences, self._prices(state))
@@ -228,7 +262,15 @@ class Chatbot:
         if action == "nutrition":
             return _message(state, "unsupported", "The catalog has no sourced nutrition values to report."), state
         if action == "greeting":
-            return _message(state, "greeting", "Hello! " + HELP), state
+            return _message(state, "greeting", "Hello! What would you like to cook or plan?"), state
+        if action == "identity":
+            return _message(state, "help", "I'm Mealora AI, your meal-planning assistant. "
+                            "I suggest recipes from the catalog, build seven-day menus and "
+                            "help you plan around your ingredients, dietary preferences and MAD budget."), state
+        if action == "language":
+            return _message(state, "help", "English is the supported language for recipes and meal plans. "
+                            "I can recognize greetings like 'bonjour'. For meal requests, "
+                            "try 'Suggest a quick dinner' in English."), state
         if action == "goodbye":
             return _message(state, "goodbye", "Goodbye. Say 'reset' to clear your preferences."), state
         if action == "preferences":
