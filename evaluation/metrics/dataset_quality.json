@@ -1,0 +1,106 @@
+{
+  "challenge": {
+    "actions": {
+      "clarify": 6,
+      "classify": 16,
+      "out_of_domain": 4,
+      "unsupported": 4
+    },
+    "internal_near_duplicate_count": 0,
+    "origin": "synthetic",
+    "raw_count": 30,
+    "valid_count": 30
+  },
+  "intents": {
+    "ambiguous_raw": 0,
+    "class_counts": {
+      "budget_meal_plan": 30,
+      "dietary_preference": 30,
+      "goodbye": 30,
+      "greeting": 30,
+      "help": 30,
+      "ingredient_based_recipe": 30,
+      "ingredient_exclusion": 30,
+      "meal_plan_adjustment": 30,
+      "nutrition_query": 30,
+      "recommend_recipe": 30,
+      "shopping_list": 30,
+      "weekly_meal_plan": 30
+    },
+    "classes": 12,
+    "exact_duplicate_count": 0,
+    "near_duplicate_count": 0,
+    "near_pairs": [],
+    "normalized_duplicate_count": 0,
+    "origins": {
+      "synthetic": 360
+    },
+    "raw_count": 360,
+    "rejections": {},
+    "removed_count": 0,
+    "text_lengths": {
+      "histogram": {
+        "01–05": 59,
+        "06–10": 197,
+        "11–15": 102,
+        "16–20": 2
+      },
+      "max": 18,
+      "mean": 8.68,
+      "median": 9.0,
+      "min": 1,
+      "p95": 13.0
+    },
+    "valid_count": 360
+  },
+  "price_references": {
+    "unknown": 65
+  },
+  "recipes": {
+    "allergen_status": {
+      "ingredient_screened": 30
+    },
+    "dietary_status": {
+      "rule_derived": 30
+    },
+    "dietary_tags": {
+      "dairy_free": 26,
+      "gluten_free": 21,
+      "vegan": 17,
+      "vegetarian": 25
+    },
+    "distinct_ingredients": 65,
+    "duplicate_count": 0,
+    "ingredient_entries": 154,
+    "license_distribution": {
+      "Project-controlled original material": 30
+    },
+    "meal_types": {
+      "breakfast": 10,
+      "dinner": 10,
+      "lunch": 10
+    },
+    "missing_values": {
+      "cook_time_minutes": 0,
+      "cuisine": 25,
+      "estimated_cost_mad": 30,
+      "instructions": 0,
+      "meal_type": 0,
+      "nutrition": 30,
+      "prep_time_minutes": 0,
+      "servings": 0,
+      "total_time_minutes": 0
+    },
+    "nutrition_coverage": 0,
+    "price_coverage": 0,
+    "quantity_coverage": 154,
+    "raw_count": 30,
+    "rejected_count": 0,
+    "rejections": {},
+    "source_distribution": {
+      "mealora_recipes": 30
+    },
+    "unit_coverage": 154,
+    "valid_count": 30
+  }
+}

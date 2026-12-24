@@ -1,0 +1,66 @@
+ingredient_id,ingredient_name,price_mad,price_quantity,price_unit,source_id,location,observed_date,price_type,confidence,notes
+almond,almond,,,,,,,unknown,,No verified item benchmark
+apple,apple,,,,,,,unknown,,No verified item benchmark
+avocado,avocado,,,,,,,unknown,,No verified item benchmark
+banana,banana,,,,,,,unknown,,No verified item benchmark
+bell-pepper,bell pepper,,,,,,,unknown,,No verified item benchmark
+bulgur,bulgur,,,,,,,unknown,,No verified item benchmark
+cabbage,cabbage,,,,,,,unknown,,No verified item benchmark
+canned-sardines,canned sardines,,,,,,,unknown,,No verified item benchmark
+carrot,carrot,,,,,,,unknown,,No verified item benchmark
+chicken-breast,chicken breast,,,,,,,unknown,,No verified item benchmark
+chicken-thigh,chicken thigh,,,,,,,unknown,,No verified item benchmark
+cinnamon,cinnamon,,,,,,,unknown,,No verified item benchmark
+cod-fillet,cod fillet,,,,,,,unknown,,No verified item benchmark
+cooked-beet,cooked beet,,,,,,,unknown,,No verified item benchmark
+cooked-black-bean,cooked black bean,,,,,,,unknown,,No verified item benchmark
+cooked-chickpea,cooked chickpea,,,,,,,unknown,,No verified item benchmark
+cooked-lentil,cooked lentil,,,,,,,unknown,,No verified item benchmark
+cooked-rice,cooked rice,,,,,,,unknown,,No verified item benchmark
+cooked-white-bean,cooked white bean,,,,,,,unknown,,No verified item benchmark
+corn,corn,,,,,,,unknown,,No verified item benchmark
+couscous,couscous,,,,,,,unknown,,No verified item benchmark
+cucumber,cucumber,,,,,,,unknown,,No verified item benchmark
+cumin,cumin,,,,,,,unknown,,No verified item benchmark
+date,date,,,,,,,unknown,,No verified item benchmark
+dried-fig,dried fig,,,,,,,unknown,,No verified item benchmark
+egg,egg,,,,,,,unknown,,No verified item benchmark
+eggplant,eggplant,,,,,,,unknown,,No verified item benchmark
+garlic,garlic,,,,,,,unknown,,No verified item benchmark
+ginger,ginger,,,,,,,unknown,,No verified item benchmark
+green-olive,green olive,,,,,,,unknown,,No verified item benchmark
+ground-beef,ground beef,,,,,,,unknown,,No verified item benchmark
+lemon-juice,lemon juice,,,,,,,unknown,,No verified item benchmark
+lime-juice,lime juice,,,,,,,unknown,,No verified item benchmark
+milk,milk,,,,,,,unknown,,No verified item benchmark
+millet,millet,,,,,,,unknown,,No verified item benchmark
+mint,mint,,,,,,,unknown,,No verified item benchmark
+mushroom,mushroom,,,,,,,unknown,,No verified item benchmark
+olive-oil,olive oil,,,,,,,unknown,,No verified item benchmark
+onion,onion,,,,,,,unknown,,No verified item benchmark
+orange,orange,,,,,,,unknown,,No verified item benchmark
+paprika,paprika,,,,,,,unknown,,No verified item benchmark
+parsley,parsley,,,,,,,unknown,,No verified item benchmark
+pea,pea,,,,,,,unknown,,No verified item benchmark
+peanut-butter,peanut butter,,,,,,,unknown,,No verified item benchmark
+pear,pear,,,,,,,unknown,,No verified item benchmark
+pearl-barley,pearl barley,,,,,,,unknown,,No verified item benchmark
+plain-yogurt,plain yogurt,,,,,,,unknown,,No verified item benchmark
+potato,potato,,,,,,,unknown,,No verified item benchmark
+pumpkin,pumpkin,,,,,,,unknown,,No verified item benchmark
+raisins,raisins,,,,,,,unknown,,No verified item benchmark
+red-lentil,red lentil,,,,,,,unknown,,No verified item benchmark
+rice-noodles,rice noodles,,,,,,,unknown,,No verified item benchmark
+rolled-oats,rolled oats,,,,,,,unknown,,No verified item benchmark
+salt,salt,,,,,,,unknown,,No verified item benchmark
+sesame-seeds,sesame seeds,,,,,,,unknown,,No verified item benchmark
+spinach,spinach,,,,,,,unknown,,No verified item benchmark
+sweet-potato,sweet potato,,,,,,,unknown,,No verified item benchmark
+tahini,tahini,,,,,,,unknown,,No verified item benchmark
+tomato,tomato,,,,,,,unknown,,No verified item benchmark
+walnut,walnut,,,,,,,unknown,,No verified item benchmark
+water,water,,,,,,,unknown,,No verified item benchmark
+wheat-pasta,wheat pasta,,,,,,,unknown,,No verified item benchmark
+white-rice,white rice,,,,,,,unknown,,No verified item benchmark
+whole-wheat-bread,whole wheat bread,,,,,,,unknown,,No verified item benchmark
+zucchini,zucchini,,,,,,,unknown,,No verified item benchmark

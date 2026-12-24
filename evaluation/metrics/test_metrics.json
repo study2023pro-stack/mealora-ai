@@ -1,0 +1,286 @@
+{
+  "model_version": "0.3.0",
+  "metadata_sha256": "dc1a5393329da3186dad35e2594b00230a7097d5f100814df4dd8ae2a2d5e22a",
+  "artifact_sha256": "ccaa42166af82e76529e0f2ee8f2844d4bf2481dcbf88b423a024d986506ae25",
+  "dataset_sha256": "d1b26edc6b4984a0be0b60c2bd779f80fe28dceb77b944c7b49975cbe0686edf",
+  "labels": [
+    "greeting",
+    "recommend_recipe",
+    "ingredient_based_recipe",
+    "budget_meal_plan",
+    "dietary_preference",
+    "ingredient_exclusion",
+    "weekly_meal_plan",
+    "nutrition_query",
+    "shopping_list",
+    "meal_plan_adjustment",
+    "help",
+    "goodbye"
+  ],
+  "count": 54,
+  "correct": 19,
+  "incorrect": 35,
+  "accuracy": 0.35185185185185186,
+  "confusion_matrix": [
+    [
+      5,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "macro": {
+    "precision": 0.33035714285714285,
+    "recall": 0.3333333333333333,
+    "f1": 0.3271978021978022
+  },
+  "weighted": {
+    "precision": 0.36177248677248675,
+    "recall": 0.35185185185185186,
+    "f1": 0.3516076516076516
+  },
+  "per_class": {
+    "greeting": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1": 0.8333333333333334,
+      "support": 6
+    },
+    "recommend_recipe": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3
+    },
+    "ingredient_based_recipe": {
+      "precision": 0.2857142857142857,
+      "recall": 0.3333333333333333,
+      "f1": 0.3076923076923077,
+      "support": 6
+    },
+    "budget_meal_plan": {
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "support": 3
+    },
+    "dietary_preference": {
+      "precision": 0.75,
+      "recall": 0.5,
+      "f1": 0.6,
+      "support": 6
+    },
+    "ingredient_exclusion": {
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "support": 3
+    },
+    "weekly_meal_plan": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 6
+    },
+    "nutrition_query": {
+      "precision": 0.42857142857142855,
+      "recall": 0.5,
+      "f1": 0.46153846153846156,
+      "support": 6
+    },
+    "shopping_list": {
+      "precision": 0.25,
+      "recall": 0.3333333333333333,
+      "f1": 0.2857142857142857,
+      "support": 3
+    },
+    "meal_plan_adjustment": {
+      "precision": 0.25,
+      "recall": 0.16666666666666666,
+      "f1": 0.2,
+      "support": 6
+    },
+    "help": {
+      "precision": 0.5,
+      "recall": 0.6666666666666666,
+      "f1": 0.5714285714285714,
+      "support": 3
+    },
+    "goodbye": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3
+    }
+  },
+  "loss": 2.2867419719696045,
+  "confidence_policy": {
+    "threshold": 0.6,
+    "accepted": 8,
+    "abstained": 46,
+    "coverage": 0.14814814814814814,
+    "selective_accuracy": 0.25
+  }
+}

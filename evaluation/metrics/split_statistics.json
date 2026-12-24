@@ -1,0 +1,119 @@
+{
+  "class_counts": {
+    "test": {
+      "budget_meal_plan": 3,
+      "dietary_preference": 6,
+      "goodbye": 3,
+      "greeting": 6,
+      "help": 3,
+      "ingredient_based_recipe": 6,
+      "ingredient_exclusion": 3,
+      "meal_plan_adjustment": 6,
+      "nutrition_query": 6,
+      "recommend_recipe": 3,
+      "shopping_list": 3,
+      "weekly_meal_plan": 6
+    },
+    "train": {
+      "budget_meal_plan": 21,
+      "dietary_preference": 21,
+      "goodbye": 21,
+      "greeting": 21,
+      "help": 21,
+      "ingredient_based_recipe": 21,
+      "ingredient_exclusion": 21,
+      "meal_plan_adjustment": 21,
+      "nutrition_query": 21,
+      "recommend_recipe": 21,
+      "shopping_list": 21,
+      "weekly_meal_plan": 21
+    },
+    "validation": {
+      "budget_meal_plan": 6,
+      "dietary_preference": 3,
+      "goodbye": 6,
+      "greeting": 3,
+      "help": 6,
+      "ingredient_based_recipe": 3,
+      "ingredient_exclusion": 6,
+      "meal_plan_adjustment": 3,
+      "nutrition_query": 3,
+      "recommend_recipe": 6,
+      "shopping_list": 6,
+      "weekly_meal_plan": 3
+    }
+  },
+  "counts": {
+    "test": 54,
+    "train": 252,
+    "validation": 54
+  },
+  "group_counts": {
+    "test": 18,
+    "train": 84,
+    "validation": 18
+  },
+  "pairwise_overlap": {
+    "test/challenge": {
+      "group_id": 0,
+      "near_duplicates": 0,
+      "sample_id": 0,
+      "source_conversation_id": 0,
+      "template_family": 0,
+      "text_normalized": 0
+    },
+    "train/challenge": {
+      "group_id": 0,
+      "near_duplicates": 0,
+      "sample_id": 0,
+      "source_conversation_id": 0,
+      "template_family": 0,
+      "text_normalized": 0
+    },
+    "train/test": {
+      "group_id": 0,
+      "near_duplicates": 0,
+      "sample_id": 0,
+      "source_conversation_id": 0,
+      "template_family": 0,
+      "text_normalized": 0
+    },
+    "train/validation": {
+      "group_id": 0,
+      "near_duplicates": 0,
+      "sample_id": 0,
+      "source_conversation_id": 0,
+      "template_family": 0,
+      "text_normalized": 0
+    },
+    "validation/challenge": {
+      "group_id": 0,
+      "near_duplicates": 0,
+      "sample_id": 0,
+      "source_conversation_id": 0,
+      "template_family": 0,
+      "text_normalized": 0
+    },
+    "validation/test": {
+      "group_id": 0,
+      "near_duplicates": 0,
+      "sample_id": 0,
+      "source_conversation_id": 0,
+      "template_family": 0,
+      "text_normalized": 0
+    }
+  },
+  "train_text_lengths": {
+    "histogram": {
+      "01–05": 40,
+      "06–10": 143,
+      "11–15": 68,
+      "16–20": 1
+    },
+    "max": 18,
+    "mean": 8.68,
+    "median": 9.0,
+    "min": 1,
+    "p95": 13.0
+  }
+}

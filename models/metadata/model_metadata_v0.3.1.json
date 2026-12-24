@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "version": "0.3.1",
+  "architecture": "mealora_intent_bilstm",
+  "artifact": {
+    "path": "models/artifacts/mealora_intent_bilstm_v0.3.1.keras",
+    "sha256": "58c256adf675bb3ef51f46434006a9dd8076be68d35102ae1fd384eb631cdb00",
+    "bytes": 1225531
+  },
+  "framework": {
+    "python": "3.12.16",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "tensorflow": "2.21.0",
+    "keras": "3.16.0",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.10.0",
+    "training_device": "CPU:0",
+    "physical_devices": [
+      "/physical_device:CPU:0"
+    ]
+  },
+  "label_mapping": {
+    "budget_meal_plan": 3,
+    "dietary_preference": 4,
+    "goodbye": 11,
+    "greeting": 0,
+    "help": 10,
+    "ingredient_based_recipe": 2,
+    "ingredient_exclusion": 5,
+    "meal_plan_adjustment": 9,
+    "nutrition_query": 7,
+    "recommend_recipe": 1,
+    "shopping_list": 8,
+    "weekly_meal_plan": 6
+  },
+  "config": {
+    "max_tokens": 3000,
+    "sequence_length": 24,
+    "embedding_dim": 48,
+    "lstm_units": 32,
+    "dense_units": 32,
+    "dropout": 0.35,
+    "learning_rate": 0.0025,
+    "batch_size": 24,
+    "max_epochs": 45,
+    "patience": 6,
+    "seed": 42
+  },
+  "input_shape": [
+    null,
+    1
+  ],
+  "output_shape": [
+    null,
+    12
+  ],
+  "parameters": {
+    "trainable": 96364,
+    "non_trainable": 0
+  },
+  "preprocessing": {
+    "normalizer": "src.ai.preprocessing.normalize_text",
+    "training_column": "text_normalized",
+    "standardize": null,
+    "split": "whitespace",
+    "output_mode": "int",
+    "padding": "right",
+    "truncation": "right",
+    "padding_mask": true
+  },
+  "vocabulary": {
+    "size": 1524,
+    "source": "train.csv",
+    "storage": "Keras TextVectorization layer configuration",
+    "padding_index": 0,
+    "oov_index": 1,
+    "training_lengths": {
+      "min": 1,
+      "max": 18,
+      "mean": 9.083817427385892,
+      "median": 9.0,
+      "p95": 13.0
+    }
+  },
+  "dataset_sha256": {
+    "train": "ce0d6eae18bcb05bf21b646a1dc7e7af1a6127cdeab1f321150d394894200acc",
+    "validation": "5f221a39a69df794ea82d8348fd7af2c0afa5c7134e678d1a71dc10c7140d1a8",
+    "test": "2390539de0f4ac09d3aabc0f34d75afec6169408d7e7935deb49c2e18cc828f8",
+    "challenge": "5822cf13961a1699a11131e0550e3ba525e524e230301f2941178f7c600161a9"
+  },
+  "confidence": {
+    "selected": {
+      "threshold": 0.9,
+      "accepted": 51,
+      "abstained": 45,
+      "coverage": 0.53125,
+      "selective_accuracy": 0.9019607843137255,
+      "correct_accepted": 46,
+      "incorrect_accepted": 5,
+      "abstention_rate": 0.46875
+    },
+    "candidates": [
+      {
+        "threshold": 0.25,
+        "accepted": 95,
+        "abstained": 1,
+        "coverage": 0.9895833333333334,
+        "selective_accuracy": 0.7368421052631579,
+        "correct_accepted": 70,
+        "incorrect_accepted": 25,
+        "abstention_rate": 0.01041666666666663
+      },
+      {
+        "threshold": 0.35,
+        "accepted": 93,
+        "abstained": 3,
+        "coverage": 0.96875,
+        "selective_accuracy": 0.7311827956989247,
+        "correct_accepted": 68,
+        "incorrect_accepted": 25,
+        "abstention_rate": 0.03125
+      },
+      {
+        "threshold": 0.45,
+        "accepted": 89,
+        "abstained": 7,
+        "coverage": 0.9270833333333334,
+        "selective_accuracy": 0.7528089887640449,
+        "correct_accepted": 67,
+        "incorrect_accepted": 22,
+        "abstention_rate": 0.07291666666666663
+      },
+      {
+        "threshold": 0.55,
+        "accepted": 87,
+        "abstained": 9,
+        "coverage": 0.90625,
+        "selective_accuracy": 0.7586206896551724,
+        "correct_accepted": 66,
+        "incorrect_accepted": 21,
+        "abstention_rate": 0.09375
+      },
+      {
+        "threshold": 0.6,
+        "accepted": 82,
+        "abstained": 14,
+        "coverage": 0.8541666666666666,
+        "selective_accuracy": 0.7804878048780488,
+        "correct_accepted": 64,
+        "incorrect_accepted": 18,
+        "abstention_rate": 0.14583333333333337
+      },
+      {
+        "threshold": 0.7,
+        "accepted": 69,
+        "abstained": 27,
+        "coverage": 0.71875,
+        "selective_accuracy": 0.8115942028985508,
+        "correct_accepted": 56,
+        "incorrect_accepted": 13,
+        "abstention_rate": 0.28125
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 64,
+        "abstained": 32,
+        "coverage": 0.6666666666666666,
+        "selective_accuracy": 0.84375,
+        "correct_accepted": 54,
+        "incorrect_accepted": 10,
+        "abstention_rate": 0.33333333333333337
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 51,
+        "abstained": 45,
+        "coverage": 0.53125,
+        "selective_accuracy": 0.9019607843137255,
+        "correct_accepted": 46,
+        "incorrect_accepted": 5,
+        "abstention_rate": 0.46875
+      },
+      {
+        "threshold": 0.95,
+        "accepted": 42,
+        "abstained": 54,
+        "coverage": 0.4375,
+        "selective_accuracy": 0.9523809523809523,
+        "correct_accepted": 40,
+        "incorrect_accepted": 2,
+        "abstention_rate": 0.5625
+      }
+    ],
+    "rule": "Maximize validation coverage with accuracy >= 0.90 and coverage >= 0.25. Otherwise maximize selective accuracy at the coverage floor; use 0.95 if no threshold meets the floor. Abstain on all-OOV inputs.",
+    "coverage_target_met": true
+  },
+  "selected_experiment": "regularized_48d",
+  "evaluation": {
+    "test": "evaluation/metrics/v0.3.1/test_metrics.json",
+    "challenge": "evaluation/metrics/v0.3.1/challenge_metrics.json"
+  },
+  "serialization_probe": {
+    "texts": [
+      "without butter on my plate",
+      "could you make a menu for seven days?"
+    ],
+    "scores_before_save": [
+      [
+        3.5547007428249344e-05,
+        0.0003281709214206785,
+        0.0017492444021627307,
+        0.004877828061580658,
+        0.01594373770058155,
+        0.9078198671340942,
+        0.024539832025766373,
+        0.003418274223804474,
+        0.00019480165792629123,
+        0.014790170826017857,
+        0.0010516616748645902,
+        0.025250835344195366
+      ],
+      [
+        2.730850155785447e-06,
+        0.022243767976760864,
+        0.0006441838340833783,
+        5.978759872959927e-05,
+        0.0010694570373743773,
+        0.006680053658783436,
+        0.9624044895172119,
+        0.0026648982893675566,
+        0.0007203402929008007,
+        0.00013832899276167154,
+        0.0024652606807649136,
+        0.0009067776845768094
+      ]
+    ],
+    "atol": 1e-06
+  },
+  "dataset_path": "data/processed/intents_v031"
+}

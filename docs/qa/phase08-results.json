@@ -1,0 +1,798 @@
+{
+  "phase": "08",
+  "target": "v0.6.0",
+  "date": "2026-12-23",
+  "additional_cost_mad": 0,
+  "baseline": {
+    "commit": "467dabbbf3433a9bfb4b1579ab9c6183442c32f4",
+    "tag": "v0.5.0",
+    "archived_files": 179,
+    "passing_tests": 80,
+    "masking_warnings": 21,
+    "previous_receipts_verified": 5
+  },
+  "automated_checks": {
+    "passing_tests": 122,
+    "failed": 0,
+    "skipped": 0,
+    "existing_tests": 80,
+    "new_regressions": 13,
+    "phase08_qa_checks": 29,
+    "masking_warnings": 78,
+    "duration_seconds": 23.36,
+    "compiled_python_files": 66,
+    "dependency_integrity": "PASS",
+    "frozen_dataset_checks": 2,
+    "phase06_byte_identical_demos": 12,
+    "test_directory_removed": true
+  },
+  "application_qa": [
+    {
+      "name": "test_application_scenario[vegetarian_servings]",
+      "status": "PASS",
+      "seconds": 0.191
+    },
+    {
+      "name": "test_application_scenario[pantry_followup]",
+      "status": "PASS",
+      "seconds": 0.392
+    },
+    {
+      "name": "test_application_scenario[budget_followup]",
+      "status": "PASS",
+      "seconds": 0.386
+    },
+    {
+      "name": "test_application_scenario[ambiguous_meal_scope]",
+      "status": "PASS",
+      "seconds": 0.189
+    },
+    {
+      "name": "test_application_scenario[meal_and_budget]",
+      "status": "PASS",
+      "seconds": 0.189
+    },
+    {
+      "name": "test_application_scenario[diet_correction]",
+      "status": "PASS",
+      "seconds": 0.391
+    },
+    {
+      "name": "test_application_scenario[conflicting_diets]",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_scenario[external_action]",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_scenario[medical_diet]",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_scenario[nutrition_data]",
+      "status": "PASS",
+      "seconds": 0.192
+    },
+    {
+      "name": "test_application_scenario[exclusion]",
+      "status": "PASS",
+      "seconds": 0.198
+    },
+    {
+      "name": "test_application_scenario[allergy]",
+      "status": "PASS",
+      "seconds": 0.197
+    },
+    {
+      "name": "test_application_scenario[unknown_allergy]",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_scenario[unknown_meal_budget]",
+      "status": "PASS",
+      "seconds": 0.197
+    },
+    {
+      "name": "test_application_scenario[zero_budget]",
+      "status": "PASS",
+      "seconds": 0.202
+    },
+    {
+      "name": "test_application_scenario[negative_budget]",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_scenario[missing_period]",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_scenario[invalid_budget]",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_scenario[weekly_budget]",
+      "status": "PASS",
+      "seconds": 0.197
+    },
+    {
+      "name": "test_application_scenario[infeasible_pantry]",
+      "status": "PASS",
+      "seconds": 0.191
+    },
+    {
+      "name": "test_application_scenario[weekly_slots]",
+      "status": "PASS",
+      "seconds": 0.193
+    },
+    {
+      "name": "test_application_scenario[known_exact_budget]",
+      "status": "PASS",
+      "seconds": 0.191
+    },
+    {
+      "name": "test_application_scenario[known_over_budget]",
+      "status": "PASS",
+      "seconds": 0.204
+    },
+    {
+      "name": "test_application_scenario[replacement_confirm]",
+      "status": "PASS",
+      "seconds": 0.391
+    },
+    {
+      "name": "test_application_scenario[replacement_cancel]",
+      "status": "PASS",
+      "seconds": 0.386
+    },
+    {
+      "name": "test_application_scenario[unsupported_duration]",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_recovers_after_model_load_failure",
+      "status": "PASS",
+      "seconds": 0.157
+    },
+    {
+      "name": "test_confident_wrong_suggestion_cannot_authorize_action",
+      "status": "PASS",
+      "seconds": 0.001
+    },
+    {
+      "name": "test_application_messages_are_distinct_from_frozen_evaluation",
+      "status": "PASS",
+      "seconds": 0.004
+    }
+  ],
+  "baseline_performance_and_mask_probe": {
+    "date": "2026-12-23",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.16",
+    "tensorflow": "2.21.0",
+    "keras": "3.16.0",
+    "cold_assistant_turn": {
+      "samples": 1,
+      "median_ms": 6851.717,
+      "max_ms": 6851.717
+    },
+    "warm_assistant_turn": {
+      "samples": 15,
+      "median_ms": 124.744,
+      "max_ms": 134.915
+    },
+    "weekly_plan": {
+      "samples": 30,
+      "median_ms": 1.18,
+      "max_ms": 1.243
+    },
+    "recipe_search": {
+      "samples": 50,
+      "median_ms": 0.057,
+      "max_ms": 0.086
+    },
+    "mask_probe": {
+      "0.3.0": {
+        "max_delta_padded_vs_trimmed": 0.0,
+        "max_delta_implicit_vs_explicit": 0.0,
+        "warning_layers": [
+          "backward_lstm_1",
+          "bilstm",
+          "forward_lstm_1"
+        ]
+      },
+      "0.3.1": {
+        "max_delta_padded_vs_trimmed": 0.0,
+        "max_delta_implicit_vs_explicit": 0.0,
+        "warning_layers": [
+          "backward_lstm",
+          "bilstm",
+          "forward_lstm"
+        ]
+      }
+    }
+  },
+  "chrome": {
+    "layouts": [
+      {
+        "page": "AI Assistant",
+        "viewport": [
+          1366,
+          768
+        ],
+        "body": [
+          1366,
+          1066,
+          1066
+        ]
+      },
+      {
+        "page": "Explore Recipes",
+        "viewport": [
+          1366,
+          768
+        ],
+        "body": [
+          1366,
+          1066,
+          1066
+        ]
+      },
+      {
+        "page": "Recipe detail",
+        "viewport": [
+          1366,
+          768
+        ],
+        "body": [
+          1366,
+          1066,
+          1066
+        ]
+      },
+      {
+        "page": "Meal Planner",
+        "viewport": [
+          1366,
+          768
+        ],
+        "body": [
+          1366,
+          1066,
+          1066
+        ]
+      },
+      {
+        "page": "Shopping List",
+        "viewport": [
+          1366,
+          768
+        ],
+        "body": [
+          1366,
+          1066,
+          1066
+        ]
+      },
+      {
+        "page": "Shopping List with rows",
+        "viewport": [
+          1366,
+          768
+        ],
+        "body": [
+          1366,
+          1066,
+          1066
+        ]
+      },
+      {
+        "page": "Settings",
+        "viewport": [
+          1366,
+          768
+        ],
+        "body": [
+          1366,
+          1066,
+          1066
+        ]
+      },
+      {
+        "page": "AI Assistant",
+        "viewport": [
+          1920,
+          1080
+        ],
+        "body": [
+          1920,
+          1620,
+          1620
+        ]
+      },
+      {
+        "page": "Explore Recipes",
+        "viewport": [
+          1920,
+          1080
+        ],
+        "body": [
+          1920,
+          1620,
+          1620
+        ]
+      },
+      {
+        "page": "Recipe detail",
+        "viewport": [
+          1920,
+          1080
+        ],
+        "body": [
+          1920,
+          1620,
+          1620
+        ]
+      },
+      {
+        "page": "Meal Planner",
+        "viewport": [
+          1920,
+          1080
+        ],
+        "body": [
+          1920,
+          1620,
+          1620
+        ]
+      },
+      {
+        "page": "Shopping List",
+        "viewport": [
+          1920,
+          1080
+        ],
+        "body": [
+          1920,
+          1620,
+          1620
+        ]
+      },
+      {
+        "page": "Shopping List with rows",
+        "viewport": [
+          1920,
+          1080
+        ],
+        "body": [
+          1920,
+          1620,
+          1620
+        ]
+      },
+      {
+        "page": "Settings",
+        "viewport": [
+          1920,
+          1080
+        ],
+        "body": [
+          1920,
+          1620,
+          1620
+        ]
+      },
+      {
+        "page": "AI Assistant",
+        "viewport": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          390,
+          390
+        ]
+      },
+      {
+        "page": "Explore Recipes",
+        "viewport": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          390,
+          390
+        ]
+      },
+      {
+        "page": "Recipe detail",
+        "viewport": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          390,
+          390
+        ]
+      },
+      {
+        "page": "Meal Planner",
+        "viewport": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          390,
+          390
+        ]
+      },
+      {
+        "page": "Shopping List",
+        "viewport": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          390,
+          390
+        ]
+      },
+      {
+        "page": "Shopping List with rows",
+        "viewport": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          390,
+          390
+        ]
+      },
+      {
+        "page": "Settings",
+        "viewport": [
+          390,
+          844
+        ],
+        "body": [
+          390,
+          390,
+          390
+        ]
+      }
+    ],
+    "workflows": [
+      "personalization",
+      "keyboard activation",
+      "real chat",
+      "weekly plan",
+      "all 30 recipe cards",
+      "replacement confirmation and cancellation",
+      "21-slot CSV",
+      "weekly budget",
+      "catalog page restoration and empty search 1366",
+      "checked manual quantity survives sync and downloads 1366",
+      "reset confirmation and cancellation 1366",
+      "catalog page restoration and empty search 1920",
+      "checked manual quantity survives sync and downloads 1920",
+      "reset confirmation and cancellation 1920",
+      "catalog page restoration and empty search 390",
+      "checked manual quantity survives sync and downloads 390",
+      "reset confirmation and cancellation 390"
+    ],
+    "errors": [],
+    "network": [],
+    "startup_ms": 1241,
+    "http": {
+      "root": 200,
+      "health": 200
+    },
+    "chrome": "159.0.8154.59",
+    "input_border": "rgb(122, 141, 128)",
+    "cold_browser_render_ms": 1202,
+    "keyboard": {
+      "tag": "BUTTON",
+      "label": "calendar_month\n\nPlan my week",
+      "visible": true,
+      "outline": "2px solid"
+    },
+    "first_browser_response_ms": 8480,
+    "warm_browser_response_ms": 863,
+    "python_peak_working_set_bytes": [
+      11907072,
+      386445312
+    ],
+    "port_closed": true
+  },
+  "accessibility": {
+    "reference": "WCAG 2.2 AA",
+    "old_input_border_contrast": {
+      "white": 2.05,
+      "cream": 1.91
+    },
+    "updated_input_border_contrast": {
+      "white": 3.53,
+      "cream": 3.28
+    },
+    "screen_reader_audit": "UNVERIFIED"
+  },
+  "linux_runtime": "UNVERIFIED",
+  "free_host_resource_usage": "UNVERIFIED",
+  "colab": "UNVERIFIED",
+  "overall_status": "PASS",
+  "release_transaction": {
+    "git_approval": "APPROVED_AFTER_SOURCE_INSPECTION",
+    "branch": "main",
+    "starting_head": "467dabbbf3433a9bfb4b1579ab9c6183442c32f4",
+    "reviewed_candidate_paths": 24,
+    "staged_checks": "PASS",
+    "implementation_commit": "1c508dac4f33d460b8a685433b56e8a239bde7e6",
+    "annotated_tag": "v0.6.0",
+    "archive": "versions/Mealora_AI_V0.6.0.zip",
+    "receipt": "versions/Mealora_AI_V0.6.0.zip.sha256",
+    "isolated_recovery": "PASS",
+    "earlier_test_scratch_removed": true,
+    "recovery": {
+      "tag": "v0.6.0",
+      "commit": "1c508dac4f33d460b8a685433b56e8a239bde7e6",
+      "bytes": 3207834,
+      "sha256": "1417cc3ac14978ba888e3915ea270017dbe3498db21596e40c68b849d3e2b9ae",
+      "archived_files": 182,
+      "frozen_checks": 2,
+      "regression_and_qa": "PASS",
+      "byte_identical_demos": 12,
+      "http": {
+        "root": 200,
+        "health": 200
+      },
+      "process_stopped": true,
+      "port_closed": true,
+      "recovery_directory_removed": true,
+      "pytest_passed": 122,
+      "pytest_warnings": 78,
+      "application_qa_checks": 29,
+      "python_assertions_active": true
+    }
+  },
+  "acceptance_matrix": [
+    {
+      "criterion": 1,
+      "description": "V0.5.0 baseline",
+      "status": "PASS"
+    },
+    {
+      "criterion": 2,
+      "description": "Previous checkpoints",
+      "status": "PASS"
+    },
+    {
+      "criterion": 3,
+      "description": "Frozen datasets",
+      "status": "PASS"
+    },
+    {
+      "criterion": 4,
+      "description": "Trained models",
+      "status": "PASS"
+    },
+    {
+      "criterion": 5,
+      "description": "Approved V6 design",
+      "status": "PASS"
+    },
+    {
+      "criterion": 6,
+      "description": "AI Assistant",
+      "status": "PASS"
+    },
+    {
+      "criterion": 7,
+      "description": "Recipe Explorer",
+      "status": "PASS"
+    },
+    {
+      "criterion": 8,
+      "description": "Meal Planner",
+      "status": "PASS"
+    },
+    {
+      "criterion": 9,
+      "description": "Shopping List",
+      "status": "PASS"
+    },
+    {
+      "criterion": 10,
+      "description": "Settings",
+      "status": "PASS"
+    },
+    {
+      "criterion": 11,
+      "description": "Session isolation",
+      "status": "PASS"
+    },
+    {
+      "criterion": 12,
+      "description": "AI scope safeguards",
+      "status": "PASS"
+    },
+    {
+      "criterion": 13,
+      "description": "Clarification and confirmation",
+      "status": "PASS"
+    },
+    {
+      "criterion": 14,
+      "description": "Dietary exclusion handling",
+      "status": "PASS"
+    },
+    {
+      "criterion": 15,
+      "description": "Known-price budgets",
+      "status": "PASS"
+    },
+    {
+      "criterion": 16,
+      "description": "Unknown-price budgets",
+      "status": "PASS"
+    },
+    {
+      "criterion": 17,
+      "description": "Impossible constraints",
+      "status": "PASS"
+    },
+    {
+      "criterion": 18,
+      "description": "Shopping quantities",
+      "status": "PASS"
+    },
+    {
+      "criterion": 19,
+      "description": "Export correctness and safety",
+      "status": "PASS"
+    },
+    {
+      "criterion": 20,
+      "description": "Regression suite",
+      "status": "PASS"
+    },
+    {
+      "criterion": 21,
+      "description": "Backend demonstrations",
+      "status": "PASS"
+    },
+    {
+      "criterion": 22,
+      "description": "Independent application QA",
+      "status": "PASS"
+    },
+    {
+      "criterion": 23,
+      "description": "Keras warning investigation",
+      "status": "PASS"
+    },
+    {
+      "criterion": 24,
+      "description": "Local performance",
+      "status": "PASS"
+    },
+    {
+      "criterion": 25,
+      "description": "Desktop layout",
+      "status": "PASS"
+    },
+    {
+      "criterion": 26,
+      "description": "Narrow layout",
+      "status": "PASS"
+    },
+    {
+      "criterion": 27,
+      "description": "Keyboard review",
+      "status": "PASS"
+    },
+    {
+      "criterion": 28,
+      "description": "Accessibility findings",
+      "status": "PASS"
+    },
+    {
+      "criterion": 29,
+      "description": "Security and privacy review",
+      "status": "PASS"
+    },
+    {
+      "criterion": 30,
+      "description": "Dependency integrity",
+      "status": "PASS"
+    },
+    {
+      "criterion": 31,
+      "description": "Portable paths",
+      "status": "PASS"
+    },
+    {
+      "criterion": 32,
+      "description": "Local Streamlit smoke",
+      "status": "PASS"
+    },
+    {
+      "criterion": 33,
+      "description": "Free-host compatibility review",
+      "status": "PASS"
+    },
+    {
+      "criterion": 34,
+      "description": "Academic reproducibility review",
+      "status": "PASS"
+    },
+    {
+      "criterion": 35,
+      "description": "Colab status documented",
+      "status": "PASS"
+    },
+    {
+      "criterion": 36,
+      "description": "Documentation",
+      "status": "PASS"
+    },
+    {
+      "criterion": 37,
+      "description": "Release manifest",
+      "status": "PASS"
+    },
+    {
+      "criterion": 38,
+      "description": "Staged whitespace and credential checks",
+      "status": "PASS"
+    },
+    {
+      "criterion": 39,
+      "description": "Local implementation commit",
+      "status": "PASS"
+    },
+    {
+      "criterion": 40,
+      "description": "Annotated tag",
+      "status": "PASS"
+    },
+    {
+      "criterion": 41,
+      "description": "ZIP and SHA-256 receipt",
+      "status": "PASS"
+    },
+    {
+      "criterion": 42,
+      "description": "Tagged archive contents",
+      "status": "PASS"
+    },
+    {
+      "criterion": 43,
+      "description": "Isolated archive recovery",
+      "status": "PASS"
+    },
+    {
+      "criterion": 44,
+      "description": "Recovery cleanup",
+      "status": "PASS"
+    },
+    {
+      "criterion": 45,
+      "description": "Clean working tree",
+      "status": "PASS"
+    }
+  ]
+}

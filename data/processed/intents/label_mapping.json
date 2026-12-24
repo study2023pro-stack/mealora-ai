@@ -1,0 +1,14 @@
+{
+  "budget_meal_plan": 3,
+  "dietary_preference": 4,
+  "goodbye": 11,
+  "greeting": 0,
+  "help": 10,
+  "ingredient_based_recipe": 2,
+  "ingredient_exclusion": 5,
+  "meal_plan_adjustment": 9,
+  "nutrition_query": 7,
+  "recommend_recipe": 1,
+  "shopping_list": 8,
+  "weekly_meal_plan": 6
+}

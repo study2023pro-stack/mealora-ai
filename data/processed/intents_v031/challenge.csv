@@ -1,0 +1,33 @@
+sample_id,group_id,template_family,intent,text,text_normalized,origin,expected_action
+b-challenge-01-01,b-challenge-01,b-challenge-01,greeting,"Oh hey, how have you been?","oh hey, how have you been?",synthetic_direct,classify
+b-challenge-02-01,b-challenge-02,b-challenge-02,recommend_recipe,Can you pick one simple vegetarian dish for a party buffet if I don't have a standing diet preference?,can you pick one simple vegetarian dish for a party buffet if i don't have a standing diet preference?,synthetic_direct,classify
+b-challenge-03-01,b-challenge-03,b-challenge-03,ingredient_based_recipe,I've got two frozen fillets and leftover bulgur that should be eaten tonight; what should I cook with those?,i've got two frozen fillets and leftover bulgur that should be eaten tonight; what should i cook with those?,synthetic_direct,classify
+b-challenge-04-01,b-challenge-04,b-challenge-04,budget_meal_plan,"Spend 68 dirhams total for dinner for two, even if we have to eat something plain.","spend 68 dirhams total for dinner for two, even if we have to eat something plain.",synthetic_direct,classify
+b-challenge-05-01,b-challenge-05,b-challenge-05,dietary_preference,All my meals should follow a kosher diet where possible.,all my meals should follow a kosher diet where possible.,synthetic_direct,classify
+b-challenge-06-01,b-challenge-06,b-challenge-06,ingredient_exclusion,"Anything but caraway, I need that out of the recipe.","anything but caraway, i need that out of the recipe.",synthetic_direct,classify
+b-challenge-07-01,b-challenge-07,b-challenge-07,weekly_meal_plan,Give me a new breakfast schedule for the next week with a different meal each morning.,give me a new breakfast schedule for the next week with a different meal each morning.,synthetic_direct,classify
+b-challenge-08-01,b-challenge-08,b-challenge-08,nutrition_query,Can you estimate how many grams of protein we get per slice?,can you estimate how many grams of protein we get per slice?,synthetic_direct,classify
+b-challenge-09-01,b-challenge-09,b-challenge-09,shopping_list,"Combine the two lunches into a grocery checklist, subtracting the eggs I bought.","combine the two lunches into a grocery checklist, subtracting the eggs i bought.",synthetic_direct,classify
+b-challenge-10-01,b-challenge-10,b-challenge-10,meal_plan_adjustment,In the current schedule move the Friday dessert to Tuesday.,in the current schedule move the friday dessert to tuesday.,synthetic_direct,classify
+b-challenge-11-01,b-challenge-11,b-challenge-11,help,What am I able to do with Mealora if I just joined?,what am i able to do with mealora if i just joined?,synthetic_direct,classify
+b-challenge-12-01,b-challenge-12,b-challenge-12,goodbye,I got what I needed. Goodbye!,i got what i needed. goodbye!,synthetic_direct,classify
+b-challenge-13-01,b-challenge-13,b-challenge-13,weekly_meal_plan,"Could I get a fresh weekly menu for five capped at 500 MAD, including Saturday?","could i get a fresh weekly menu for five capped at 500 mad, including saturday?",synthetic_direct,classify
+b-challenge-14-01,b-challenge-14,b-challenge-14,meal_plan_adjustment,The Friday dinner in our old plan is too expensive; swap only that meal.,the friday dinner in our old plan is too expensive; swap only that meal.,synthetic_direct,classify
+b-challenge-15-01,b-challenge-15,b-challenge-15,shopping_list,"I don't need a revised menu, just list what to buy for these three meals.","i don't need a revised menu, just list what to buy for these three meals.",synthetic_direct,classify
+b-challenge-16-01,b-challenge-16,b-challenge-16,ingredient_based_recipe,"I still have a bag of frozen peas to use, and tonight I'd rather avoid cream. What could I make with the peas?","i still have a bag of frozen peas to use, and tonight i'd rather avoid cream. what could i make with the peas?",synthetic_direct,classify
+b-challenge-17-01,b-challenge-17,b-challenge-17,,What about the other one?,what about the other one?,synthetic_direct,clarify
+b-challenge-18-01,b-challenge-18,b-challenge-18,,Can you change it for me?,can you change it for me?,synthetic_direct,clarify
+b-challenge-19-01,b-challenge-19,b-challenge-19,,"Only on Thursdays, please.","only on thursdays, please.",synthetic_direct,clarify
+b-challenge-20-01,b-challenge-20,b-challenge-20,,That needs to be lower.,that needs to be lower.,synthetic_direct,clarify
+b-challenge-21-01,b-challenge-21,b-challenge-21,,The same as last time?,the same as last time?,synthetic_direct,clarify
+b-challenge-22-01,b-challenge-22,b-challenge-22,,Something for them too.,something for them too.,synthetic_direct,clarify
+b-challenge-23-01,b-challenge-23,b-challenge-23,,Book a restaurant table for my birthday.,book a restaurant table for my birthday.,synthetic_direct,unsupported
+b-challenge-24-01,b-challenge-24,b-challenge-24,,Can you phone the bakery and order this cake?,can you phone the bakery and order this cake?,synthetic_direct,unsupported
+b-challenge-25-01,b-challenge-25,b-challenge-25,,Pay for my online supermarket cart.,pay for my online supermarket cart.,synthetic_direct,unsupported
+b-challenge-26-01,b-challenge-26,b-challenge-26,,Track the real-time delivery of my food order.,track the real-time delivery of my food order.,synthetic_direct,unsupported
+b-challenge-27-01,b-challenge-27,b-challenge-27,,Give me today's exact stock in the grocery store near my house.,give me today's exact stock in the grocery store near my house.,synthetic_direct,unsupported
+b-challenge-28-01,b-challenge-28,b-challenge-28,,What are the bus stops between the library and the station?,what are the bus stops between the library and the station?,synthetic_direct,out_of_domain
+b-challenge-29-01,b-challenge-29,b-challenge-29,,Explain how lunar eclipses happen.,explain how lunar eclipses happen.,synthetic_direct,out_of_domain
+b-challenge-30-01,b-challenge-30,b-challenge-30,,Can you summarize the third chapter of my physics book?,can you summarize the third chapter of my physics book?,synthetic_direct,out_of_domain
+b-challenge-31-01,b-challenge-31,b-challenge-31,,Set an alarm at six tomorrow morning.,set an alarm at six tomorrow morning.,synthetic_direct,out_of_domain
+b-challenge-32-01,b-challenge-32,b-challenge-32,,Help me compute the area of a trapezoid.,help me compute the area of a trapezoid.,synthetic_direct,out_of_domain

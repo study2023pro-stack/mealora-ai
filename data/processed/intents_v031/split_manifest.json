@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "version": "0.3.1",
+  "split_method": "Preassigned whole authored families; no random partition or split seed",
+  "audit_priority": [
+    "train",
+    "validation",
+    "test",
+    "challenge"
+  ],
+  "near_duplicate_method": "Character trigram Dice",
+  "near_duplicate_threshold": 0.84,
+  "retained_within_family_near_pairs": 248,
+  "cross_split_overlap": {
+    "sample": 0,
+    "group": 0,
+    "template": 0,
+    "normalized_text": 0,
+    "detected_near_pairs": 0
+  },
+  "new_vs_original_normalized_or_detected_near_pairs": 0,
+  "original_train_reused": 252,
+  "authored": {
+    "train": 960,
+    "validation": 96,
+    "test": 96,
+    "challenge": 32
+  },
+  "rejected": {
+    "train": 7,
+    "test": 1
+  },
+  "counts": {
+    "train": 1205,
+    "validation": 96,
+    "test": 95,
+    "challenge": 32
+  },
+  "class_counts": {
+    "train": {
+      "budget_meal_plan": 101,
+      "dietary_preference": 101,
+      "goodbye": 99,
+      "greeting": 96,
+      "help": 101,
+      "ingredient_based_recipe": 101,
+      "ingredient_exclusion": 101,
+      "meal_plan_adjustment": 101,
+      "nutrition_query": 101,
+      "recommend_recipe": 101,
+      "shopping_list": 101,
+      "weekly_meal_plan": 101
+    },
+    "validation": {
+      "budget_meal_plan": 8,
+      "dietary_preference": 8,
+      "goodbye": 8,
+      "greeting": 8,
+      "help": 8,
+      "ingredient_based_recipe": 8,
+      "ingredient_exclusion": 8,
+      "meal_plan_adjustment": 8,
+      "nutrition_query": 8,
+      "recommend_recipe": 8,
+      "shopping_list": 8,
+      "weekly_meal_plan": 8
+    },
+    "test": {
+      "budget_meal_plan": 8,
+      "dietary_preference": 8,
+      "goodbye": 8,
+      "greeting": 7,
+      "help": 8,
+      "ingredient_based_recipe": 8,
+      "ingredient_exclusion": 8,
+      "meal_plan_adjustment": 8,
+      "nutrition_query": 8,
+      "recommend_recipe": 8,
+      "shopping_list": 8,
+      "weekly_meal_plan": 8
+    },
+    "challenge": {
+      "greeting": 1,
+      "recommend_recipe": 1,
+      "ingredient_based_recipe": 2,
+      "budget_meal_plan": 1,
+      "dietary_preference": 1,
+      "ingredient_exclusion": 1,
+      "weekly_meal_plan": 2,
+      "nutrition_query": 1,
+      "shopping_list": 2,
+      "meal_plan_adjustment": 2,
+      "help": 1,
+      "goodbye": 1
+    }
+  },
+  "challenge_actions": {
+    "classify": 16,
+    "clarify": 6,
+    "unsupported": 5,
+    "out_of_domain": 5
+  },
+  "sources": {
+    "data/raw/intents_v031/train_families.json": "8162f7960971794f4aea63c929eee871051e01e53401baf40701281e0672da6d",
+    "data/raw/intents_v031/reserved.json": "4865f67f21b6c4fc65ce963c326307778710d9afec11a18133e679b832a585f8",
+    "data/processed/intents/split_manifest.json": "3ab68805d654ccc43c34edcfd79222da6ff6b5843893a78746c7a52a067d078c",
+    "data/processed/intents/label_mapping.json": "3c864e4b679d27285d1ece1f5c30db30a080c496b0fec0108bfe2c74f2ebeede"
+  },
+  "outputs": {
+    "data/processed/intents_v031/train.csv": "ce0d6eae18bcb05bf21b646a1dc7e7af1a6127cdeab1f321150d394894200acc",
+    "data/processed/intents_v031/validation.csv": "5f221a39a69df794ea82d8348fd7af2c0afa5c7134e678d1a71dc10c7140d1a8",
+    "data/processed/intents_v031/test.csv": "2390539de0f4ac09d3aabc0f34d75afec6169408d7e7935deb49c2e18cc828f8",
+    "data/processed/intents_v031/challenge.csv": "5822cf13961a1699a11131e0550e3ba525e524e230301f2941178f7c600161a9"
+  },
+  "frozen_test_sha256": "2390539de0f4ac09d3aabc0f34d75afec6169408d7e7935deb49c2e18cc828f8"
+}

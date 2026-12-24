@@ -1,0 +1,323 @@
+:root {
+  --mealora-forest: #245c3b;
+  --mealora-sage: #79a47d;
+  --mealora-harvest: #e9a65b;
+  --mealora-cream: #f6f7f2;
+  --mealora-ink: #202b24;
+  --mealora-white: #fff;
+  --mealora-border: #dce4da;
+}
+
+[data-testid="stAppHeader"] {
+  background: var(--mealora-cream);
+}
+
+[data-testid="stToolbarActions"],
+[data-testid="stAppDeployButton"],
+[data-testid="stMainMenu"] {
+  display: none;
+}
+
+[data-testid="stMainBlockContainer"] {
+  max-width: 74rem;
+  padding: 3.125rem clamp(1rem, 4vw, 3.5rem) 2rem;
+}
+
+[data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > [data-testid="stHeading"] h1,
+[data-testid="stMainBlockContainer"] > [data-testid="stVerticalBlock"] > div > [data-testid="stHeading"] h1 {
+  padding: .35rem 0 .85rem;
+  border-bottom: 1px solid var(--mealora-border);
+  font-size: 1.45rem;
+  font-weight: 650;
+  letter-spacing: -.025em;
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+  background: var(--mealora-forest);
+}
+
+[data-testid="stSidebar"] [data-testid="stSidebarHeader"] button {
+  color: var(--mealora-white);
+}
+
+[data-testid="stSidebarCollapseButton"] {
+  visibility: visible !important;
+}
+
+[data-testid="stSidebarLogo"] {
+  height: 2.25rem;
+  width: auto;
+}
+
+[data-testid="stSidebarUserContent"] {
+  padding: 1.2rem 1rem;
+}
+
+.st-key-mealora_nav [data-testid="stButton"] button > div {
+  justify-content: flex-start;
+}
+
+.st-key-mealora_nav [data-testid="stButton"] button {
+  justify-content: flex-start;
+  text-align: start;
+  padding: .55rem .72rem;
+  color: var(--mealora-white);
+  border-radius: .6rem;
+}
+
+.st-key-mealora_nav [data-testid="stButton"] button:hover {
+  background: #367049;
+  border-color: #81a78a;
+}
+
+.st-key-mealora_nav [data-testid="stBaseButton-primary"] {
+  background: #316848;
+  border-color: #719b7b;
+}
+
+.st-key-mealora_pages [data-testid="stBaseButton-primary"] {
+  color: #173d28 !important;
+  background: #dbead8;
+  border-color: #dbead8;
+}
+
+.st-key-mealora_nav .st-key-mealora_pages button[data-testid="stBaseButton-primary"]:hover {
+  background: #e8f3e5;
+  border-color: #dbead8;
+}
+
+.st-key-mealora_pages {
+  min-height: max(18rem, calc(100dvh - 11.25rem));
+  gap: .42rem;
+}
+
+.st-key-mealora_pages [data-testid="stElementContainer"]:has(.st-key-nav_settings),
+.st-key-mealora_pages .st-key-nav_settings {
+  margin-top: auto;
+}
+
+.stMain :is(button, input, textarea, a):focus-visible,
+[data-testid="stSidebar"] :is(button, a):focus-visible,
+[data-testid="stCheckbox"]:has(input:focus-visible) {
+  outline: 2px solid var(--mealora-forest);
+  outline-offset: 3px;
+}
+
+[data-testid="stSidebar"] :is(button, a):focus-visible {
+  outline-color: var(--mealora-harvest);
+}
+
+.stMain [data-testid="stVerticalBlockBorderWrapper"],
+.stMain [data-testid="stVerticalBlock"][style*="border"] {
+  border-color: var(--mealora-border);
+}
+
+[class*="st-key-recipe_card_"],
+[class*="st-key-planner_card_"],
+[class*="st-key-settings_"],
+.st-key-recipe_detail_surface,
+.st-key-shopping_toolbar,
+.st-key-shopping_rows,
+.st-key-planner_toolbar,
+.st-key-replacement_confirmation {
+  background: var(--mealora-white);
+  border-color: var(--mealora-border) !important;
+  border-radius: .85rem;
+}
+
+.stMain [data-testid="stTextInput"] input,
+.stMain [data-testid="stNumberInput"] input,
+.stMain [data-testid="stNumberInput"] button {
+  background: var(--mealora-white);
+  color: var(--mealora-ink);
+}
+
+.stMain [data-testid="stCaptionContainer"],
+.stMain [data-testid="stCaptionContainer"] * {
+  color: #526459 !important;
+  opacity: 1 !important;
+}
+
+.stMain :is([data-testid="stTextInput"], [data-testid="stNumberInput"]) [data-baseweb="input"],
+.stMain [data-testid="stChatInput"] > div {
+  border: 1px solid #7a8d80;
+  background: var(--mealora-white);
+}
+
+.stMain [data-testid="stChatInput"] > div:focus-within {
+  border-color: var(--mealora-forest);
+}
+
+.st-key-assistant_workspace {
+  max-width: 48rem;
+  margin-inline: auto;
+}
+
+.st-key-assistant_welcome {
+  padding-top: clamp(2rem, 10vh, 6rem);
+}
+
+.st-key-assistant_welcome h2 {
+  font-family: Georgia, serif;
+  color: var(--mealora-forest);
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  font-weight: 400;
+  letter-spacing: -.038em;
+  padding: 0;
+}
+
+.welcome-mark {
+  display: grid;
+  place-items: center;
+  margin-bottom: .4rem;
+}
+
+.welcome-mark img {
+  border-radius: 1.1rem;
+  box-shadow: 0 6px 18px #245c3b25;
+}
+
+.st-key-assistant_welcome [data-testid="stHorizontalBlock"] {
+  max-width: 39rem;
+  margin: .75rem auto 0;
+}
+
+[data-testid="stBottomBlockContainer"] {
+  max-width: 54rem;
+}
+
+[data-testid="stChatMessage"] p {
+  overflow-wrap: anywhere;
+}
+
+[data-testid="stChatMessageContent"] {
+  min-width: 0;
+}
+
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
+  background: #e8efe5;
+}
+
+[data-testid="stChatInput"] textarea {
+  background: var(--mealora-white);
+  color: var(--mealora-ink);
+}
+
+.st-key-catalog_toolbar {
+  max-width: 33rem;
+}
+
+.recipe-mark {
+  height: 3.15rem;
+  display: grid;
+  place-items: center;
+  border-radius: .55rem;
+  background: #e9f1e7;
+  color: var(--mealora-forest);
+}
+
+.recipe-mark.breakfast {
+  background: #f8efe0;
+  color: #7a4e23;
+}
+
+.recipe-mark.dinner {
+  background: #e5ece4;
+  color: #3c6248;
+}
+
+.recipe-mark::before {
+  content: "";
+  width: 1.6rem;
+  height: 1.6rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: radial-gradient(circle, transparent 41%, currentColor 43% 47%, transparent 49%);
+}
+
+.st-key-catalog_grid [data-testid="stColumn"] {
+  display: flex;
+}
+
+.st-key-catalog_grid [class*="st-key-recipe_card_"] {
+  min-height: 12.5rem;
+  gap: .65rem;
+}
+
+.st-key-recipe_detail_surface {
+  padding: 1.4rem;
+}
+
+.st-key-recipe_detail_surface h2 {
+  color: var(--mealora-forest);
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.st-key-planner_meals [class*="st-key-planner_card_"] {
+  min-height: 11rem;
+}
+
+.st-key-shopping_rows [data-testid="stCheckbox"] p {
+  overflow-wrap: anywhere;
+}
+
+.st-key-shopping_rows [data-testid="stButton"] button {
+  color: #445d4b;
+  font-size: .8rem;
+}
+
+.st-key-shopping_rows [data-testid="stColumn"] > [data-testid="stVerticalBlock"] {
+  gap: .25rem;
+}
+
+.st-key-shopping_toolbar [data-baseweb="progress-bar"] > div {
+  background-color: #dce8db;
+}
+
+.st-key-light_appearance button:disabled {
+  color: #245c3b;
+  background: #e8f1e6;
+  border-color: #c6dac5;
+}
+
+.stMain button {
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+@media (max-width: 680px) {
+  [data-testid="stMainBlockContainer"] {
+    padding-inline: 1rem;
+  }
+  .st-key-catalog_grid [data-testid="stHorizontalBlock"],
+  .st-key-planner_meals [data-testid="stHorizontalBlock"],
+  .st-key-planner_toolbar [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]),
+  .st-key-shopping_rows [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]),
+  .st-key-recipe_detail_surface [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]) {
+    flex-wrap: wrap;
+  }
+  .st-key-catalog_grid [data-testid="stColumn"],
+  .st-key-planner_meals [data-testid="stColumn"],
+  .st-key-planner_toolbar [data-testid="stColumn"],
+  .st-key-shopping_rows [data-testid="stColumn"],
+  .st-key-recipe_detail_surface [data-testid="stColumn"] {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+  .st-key-catalog_grid [class*="st-key-recipe_card_"],
+  .st-key-planner_meals [class*="st-key-planner_card_"] {
+    min-height: auto;
+  }
+  .st-key-assistant_welcome [data-testid="stHorizontalBlock"] {
+    flex-wrap: wrap;
+  }
+  .st-key-assistant_welcome [data-testid="stColumn"] {
+    flex: 1 1 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stMain button {
+    transition: none;
+  }
+}

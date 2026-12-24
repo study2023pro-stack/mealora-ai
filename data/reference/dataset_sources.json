@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "audit": "docs/architecture/DATA_PROVENANCE.md",
+  "sources": {
+    "mealora_intents": {
+      "name": "Mealora AI English intent examples",
+      "publisher": "Mealora AI",
+      "revision": "1.0.0",
+      "access_date": "2026-12-23",
+      "path": "data/raw/intents/intents.csv",
+      "source_url": "data/raw/intents/intents.csv",
+      "license": "Project-controlled original material",
+      "rights": "Local academic use and checkpoint. Public release requires project-owner approval.",
+      "content_ownership": "Original AI-assisted project content, subject to applicable law and authoring terms.",
+      "origin_type": "synthetic",
+      "downloaded": false,
+      "fields": [
+        "sample_id",
+        "text",
+        "intent",
+        "source_id",
+        "origin_type",
+        "group_id",
+        "language",
+        "template_family",
+        "ambiguity_flag",
+        "notes"
+      ],
+      "bytes": 63979,
+      "sha256": "d666f1d73a78c54fa24b86c13d9a781e548f8ba44179107218d3b28b96aae70d"
+    },
+    "mealora_challenge": {
+      "name": "Mealora AI synthetic evaluation challenge",
+      "publisher": "Mealora AI",
+      "revision": "1.0.0",
+      "access_date": "2026-12-23",
+      "path": "data/raw/intents/challenge.csv",
+      "source_url": "data/raw/intents/challenge.csv",
+      "license": "Project-controlled original material",
+      "rights": "Local academic use and checkpoint. Public release requires project-owner approval.",
+      "content_ownership": "Original AI-assisted project content, subject to applicable law and authoring terms.",
+      "origin_type": "synthetic",
+      "downloaded": false,
+      "fields": [
+        "sample_id",
+        "text",
+        "intent",
+        "source_id",
+        "origin_type",
+        "group_id",
+        "language",
+        "template_family",
+        "ambiguity_flag",
+        "notes",
+        "expected_action"
+      ],
+      "bytes": 5922,
+      "sha256": "1224d9a6e5a30a8b0535a719561cf8d2cf596f4e5e681e0641e8879e594809e7"
+    },
+    "mealora_recipes": {
+      "name": "Mealora AI original recipe catalog",
+      "publisher": "Mealora AI",
+      "revision": "1.0.0",
+      "access_date": "2026-12-23",
+      "path": "data/raw/recipes/recipes.jsonl",
+      "source_url": "data/raw/recipes/recipes.jsonl",
+      "license": "Project-controlled original material",
+      "rights": "Local academic use and checkpoint. Public release requires project-owner approval.",
+      "content_ownership": "Original AI-assisted project content, subject to applicable law and authoring terms.",
+      "origin_type": "synthetic",
+      "downloaded": false,
+      "fields": [
+        "recipe_id",
+        "title",
+        "ingredients",
+        "source_id",
+        "source_recipe_id",
+        "meal_type",
+        "cuisine",
+        "servings",
+        "prep_time_minutes",
+        "cook_time_minutes",
+        "instructions"
+      ],
+      "bytes": 24361,
+      "sha256": "71167243cf3d8a3454b12dbb53139f4330155610825658bb85e2b788e9a9aff1"
+    }
+  },
+  "references": {
+    "data/reference/dietary_rules.json": {
+      "revision": "1.0.0",
+      "bytes": 5385,
+      "sha256": "2caea22528d4269b534d0a3f01dd94e7d0b5670053f7cc9804ac1de2b9309734"
+    },
+    "data/reference/ingredient_aliases.json": {
+      "revision": "1.0.0",
+      "bytes": 1346,
+      "sha256": "eda05ff5bdfa27b0f02cf8234748de793a741eb00bdd7705a4f07a93d29ed5fa"
+    },
+    "data/reference/ingredient_prices_mad.csv": {
+      "revision": "1.0.0",
+      "bytes": 4105,
+      "sha256": "6feace3cb93a300ededc583966e603c2e7cfef6804d09786fca96779a665771b"
+    }
+  }
+}

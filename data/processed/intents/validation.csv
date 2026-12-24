@@ -1,0 +1,55 @@
+sample_id,text,intent,source_id,origin_type,group_id,language,template_family,ambiguity_flag,notes,text_normalized
+budget_meal_plan-02-1,120dh until Thursday for all dinners.,budget_meal_plan,mealora_intents,synthetic,budget_meal_plan-02,en,budget_meal_plan-02,false,,120dh until thursday for all dinners.
+budget_meal_plan-02-2,My dinner money through Thursday is 120 MAD. Help me divide it.,budget_meal_plan,mealora_intents,synthetic,budget_meal_plan-02,en,budget_meal_plan-02,false,,my dinner money through thursday is 120 mad. help me divide it.
+budget_meal_plan-02-3,What could I set aside for each dinner before Friday with 120 dirhams?,budget_meal_plan,mealora_intents,synthetic,budget_meal_plan-02,en,budget_meal_plan-02,false,,what could i set aside for each dinner before friday with 120 dirhams?
+budget_meal_plan-10-1,My food allowance resets Monday. Keep meals until then below 150 MAD.,budget_meal_plan,mealora_intents,synthetic,budget_meal_plan-10,en,budget_meal_plan-10,false,,my food allowance resets monday. keep meals until then below 150 mad.
+budget_meal_plan-10-2,Help me get through the weekend without spending over 150 dirhams on food.,budget_meal_plan,mealora_intents,synthetic,budget_meal_plan-10,en,budget_meal_plan-10,false,,help me get through the weekend without spending over 150 dirhams on food.
+budget_meal_plan-10-3,There is 150 MAD in the food envelope for Saturday and Sunday.,budget_meal_plan,mealora_intents,synthetic,budget_meal_plan-10,en,budget_meal_plan-10,false,,there is 150 mad in the food envelope for saturday and sunday.
+dietary_preference-02-1,Going fully plant based this month.,dietary_preference,mealora_intents,synthetic,dietary_preference-02,en,dietary_preference-02,false,,going fully plant based this month.
+dietary_preference-02-2,I eat vegan. What meals would work?,dietary_preference,mealora_intents,synthetic,dietary_preference-02,en,dietary_preference-02,false,,i eat vegan. what meals would work?
+dietary_preference-02-3,Find me dishes that follow a vegan diet.,dietary_preference,mealora_intents,synthetic,dietary_preference-02,en,dietary_preference-02,false,,find me dishes that follow a vegan diet.
+goodbye-04-1,I'm done here.,goodbye,mealora_intents,synthetic,goodbye-04,en,goodbye-04,false,,i'm done here.
+goodbye-04-2,That'll do. I'm off.,goodbye,mealora_intents,synthetic,goodbye-04,en,goodbye-04,false,,that'll do. i'm off.
+goodbye-04-3,We can end the chat now.,goodbye,mealora_intents,synthetic,goodbye-04,en,goodbye-04,false,,we can end the chat now.
+goodbye-07-1,Until next week!,goodbye,mealora_intents,synthetic,goodbye-07,en,goodbye-07,false,,until next week!
+goodbye-07-2,I'll come back another day. Bye.,goodbye,mealora_intents,synthetic,goodbye-07,en,goodbye-07,false,,i'll come back another day. bye.
+goodbye-07-3,Speak to you tomorrow.,goodbye,mealora_intents,synthetic,goodbye-07,en,goodbye-07,false,,speak to you tomorrow.
+greeting-09-1,Helloo :),greeting,mealora_intents,synthetic,greeting-09,en,greeting-09,false,,helloo :)
+greeting-09-2,Hii!,greeting,mealora_intents,synthetic,greeting-09,en,greeting-09,false,,hii!
+greeting-09-3,Helo there.,greeting,mealora_intents,synthetic,greeting-09,en,greeting-09,false,,helo there.
+help-01-1,How do I use this?,help,mealora_intents,synthetic,help-01,en,help-01,false,,how do i use this?
+help-01-2,Where should I begin?,help,mealora_intents,synthetic,help-01,en,help-01,false,,where should i begin?
+help-01-3,How do you suggest that I get started here?,help,mealora_intents,synthetic,help-01,en,help-01,false,,how do you suggest that i get started here?
+help-09-1,Do I have to repeat my preferences every time?,help,mealora_intents,synthetic,help-09,en,help-09,false,,do i have to repeat my preferences every time?
+help-09-2,What context can you carry over during a chat?,help,mealora_intents,synthetic,help-09,en,help-09,false,,what context can you carry over during a chat?
+help-09-3,How does remembering earlier messages work?,help,mealora_intents,synthetic,help-09,en,help-09,false,,how does remembering earlier messages work?
+ingredient_based_recipe-05-1,Got chicken thighs thawed and some olives in the fridge.,ingredient_based_recipe,mealora_intents,synthetic,ingredient_based_recipe-05,en,ingredient_based_recipe-05,false,,got chicken thighs thawed and some olives in the fridge.
+ingredient_based_recipe-05-2,"What could I cook from the thawed chicken, olives and lemon?",ingredient_based_recipe,mealora_intents,synthetic,ingredient_based_recipe-05,en,ingredient_based_recipe-05,false,,"what could i cook from the thawed chicken, olives and lemon?"
+ingredient_based_recipe-05-3,"Chicken, a jar of green olives, lemon. That's what I have.",ingredient_based_recipe,mealora_intents,synthetic,ingredient_based_recipe-05,en,ingredient_based_recipe-05,false,,"chicken, a jar of green olives, lemon. that's what i have."
+ingredient_exclusion-02-1,"Skip onions completely, even powdered onion.",ingredient_exclusion,mealora_intents,synthetic,ingredient_exclusion-02,en,ingredient_exclusion-02,false,,"skip onions completely, even powdered onion."
+ingredient_exclusion-02-2,Take onion and onion powder out of the options.,ingredient_exclusion,mealora_intents,synthetic,ingredient_exclusion-02,en,ingredient_exclusion-02,false,,take onion and onion powder out of the options.
+ingredient_exclusion-02-3,"No onion in any form, please.",ingredient_exclusion,mealora_intents,synthetic,ingredient_exclusion-02,en,ingredient_exclusion-02,false,,"no onion in any form, please."
+ingredient_exclusion-03-1,Egg is a problem for one guest. Keep it out.,ingredient_exclusion,mealora_intents,synthetic,ingredient_exclusion-03,en,ingredient_exclusion-03,false,,egg is a problem for one guest. keep it out.
+ingredient_exclusion-03-2,Show dishes whose ingredients don't list eggs.,ingredient_exclusion,mealora_intents,synthetic,ingredient_exclusion-03,en,ingredient_exclusion-03,false,,show dishes whose ingredients don't list eggs.
+ingredient_exclusion-03-3,Can you rule out eggs for our meal?,ingredient_exclusion,mealora_intents,synthetic,ingredient_exclusion-03,en,ingredient_exclusion-03,false,,can you rule out eggs for our meal?
+meal_plan_adjustment-07-1,Add an afternoon snack to each day of the plan we have.,meal_plan_adjustment,mealora_intents,synthetic,meal_plan_adjustment-07,en,meal_plan_adjustment-07,false,,add an afternoon snack to each day of the plan we have.
+meal_plan_adjustment-07-2,Can you insert a small snack between lunch and dinner on the current schedule?,meal_plan_adjustment,mealora_intents,synthetic,meal_plan_adjustment-07,en,meal_plan_adjustment-07,false,,can you insert a small snack between lunch and dinner on the current schedule?
+meal_plan_adjustment-07-3,"Keep our meals, but fit in a weekday snack each afternoon.",meal_plan_adjustment,mealora_intents,synthetic,meal_plan_adjustment-07,en,meal_plan_adjustment-07,false,,"keep our meals, but fit in a weekday snack each afternoon."
+nutrition_query-07-1,What's the nutrition difference between the egg bowl and bean bowl?,nutrition_query,mealora_intents,synthetic,nutrition_query-07,en,nutrition_query-07,false,,what's the nutrition difference between the egg bowl and bean bowl?
+nutrition_query-07-2,Compare their calories and protein for comparable portions.,nutrition_query,mealora_intents,synthetic,nutrition_query-07,en,nutrition_query-07,false,,compare their calories and protein for comparable portions.
+nutrition_query-07-3,"Of these two dishes, which has more fiber per serving?",nutrition_query,mealora_intents,synthetic,nutrition_query-07,en,nutrition_query-07,false,,"of these two dishes, which has more fiber per serving?"
+recommend_recipe-02-1,What could I cook with only twenty minutes free?,recommend_recipe,mealora_intents,synthetic,recommend_recipe-02,en,recommend_recipe-02,false,,what could i cook with only twenty minutes free?
+recommend_recipe-02-2,"Something quick after work, please.",recommend_recipe,mealora_intents,synthetic,recommend_recipe-02,en,recommend_recipe-02,false,,"something quick after work, please."
+recommend_recipe-02-3,Can you suggest a low-effort dinner before my call?,recommend_recipe,mealora_intents,synthetic,recommend_recipe-02,en,recommend_recipe-02,false,,can you suggest a low-effort dinner before my call?
+recommend_recipe-03-1,I feel like having a warm bowl of soup.,recommend_recipe,mealora_intents,synthetic,recommend_recipe-03,en,recommend_recipe-03,false,,i feel like having a warm bowl of soup.
+recommend_recipe-03-2,Any cozy soup worth making this evening?,recommend_recipe,mealora_intents,synthetic,recommend_recipe-03,en,recommend_recipe-03,false,,any cozy soup worth making this evening?
+recommend_recipe-03-3,Give me something I can sip from a mug on a cold day.,recommend_recipe,mealora_intents,synthetic,recommend_recipe-03,en,recommend_recipe-03,false,,give me something i can sip from a mug on a cold day.
+shopping_list-05-1,Can you make a tick-box grocery checklist for this dinner?,shopping_list,mealora_intents,synthetic,shopping_list-05,en,shopping_list-05,false,,can you make a tick-box grocery checklist for this dinner?
+shopping_list-05-2,I'd like a shopping checklist I can mark at the market.,shopping_list,mealora_intents,synthetic,shopping_list-05,en,shopping_list-05,false,,i'd like a shopping checklist i can mark at the market.
+shopping_list-05-3,"Turn the ingredients into checkable grocery items, please.",shopping_list,mealora_intents,synthetic,shopping_list-05,en,shopping_list-05,false,,"turn the ingredients into checkable grocery items, please."
+shopping_list-06-1,What should I put in my basket if I make this twice?,shopping_list,mealora_intents,synthetic,shopping_list-06,en,shopping_list-06,false,,what should i put in my basket if i make this twice?
+shopping_list-06-2,Give me the grocery quantities for a double batch.,shopping_list,mealora_intents,synthetic,shopping_list-06,en,shopping_list-06,false,,give me the grocery quantities for a double batch.
+shopping_list-06-3,I need to shop for 8 portions. How much of each item should I get?,shopping_list,mealora_intents,synthetic,shopping_list-06,en,shopping_list-06,false,,i need to shop for 8 portions. how much of each item should i get?
+weekly_meal_plan-10-1,I'd like a weeklong plan for my student flat without an oven.,weekly_meal_plan,mealora_intents,synthetic,weekly_meal_plan-10,en,weekly_meal_plan-10,false,,i'd like a weeklong plan for my student flat without an oven.
+weekly_meal_plan-10-2,Could you sketch meals for seven days using a single burner?,weekly_meal_plan,mealora_intents,synthetic,weekly_meal_plan-10,en,weekly_meal_plan-10,false,,could you sketch meals for seven days using a single burner?
+weekly_meal_plan-10-3,Give me a weekly menu I can manage with a kettle and a hot plate.,weekly_meal_plan,mealora_intents,synthetic,weekly_meal_plan-10,en,weekly_meal_plan-10,false,,give me a weekly menu i can manage with a kettle and a hot plate.

@@ -1,0 +1,9 @@
+/versions export-ignore
+/data/**/*.csv text eol=lf
+/data/**/*.json text eol=lf
+/data/**/*.jsonl text eol=lf
+/data/**/*.sha256 text eol=lf
+/evaluation/**/*.json text eol=lf
+/evaluation/**/*.svg text eol=lf
+/evaluation/**/*.csv text eol=lf
+/models/artifacts/*.keras binary

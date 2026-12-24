@@ -1,0 +1,1032 @@
+{
+  "selection": "Highest restored validation macro F1, then lower validation loss and fewer model parameters.",
+  "quality_target": 0.75,
+  "selected": "regularized_48d",
+  "experiments": [
+    {
+      "name": "regularized_48d",
+      "candidate_rationale": "Compact embedding and stronger dropout for overfitting.",
+      "config": {
+        "max_tokens": 3000,
+        "sequence_length": 24,
+        "embedding_dim": 48,
+        "lstm_units": 32,
+        "dense_units": 32,
+        "dropout": 0.35,
+        "learning_rate": 0.0025,
+        "batch_size": 24,
+        "max_epochs": 45,
+        "patience": 6,
+        "seed": 42
+      },
+      "epochs": 10,
+      "best_epoch": 4,
+      "training_seconds": 9.770014300011098,
+      "training": {
+        "accuracy": 0.9983402490615845,
+        "loss": 0.01687215454876423
+      },
+      "validation": {
+        "loss": 1.2152353525161743,
+        "labels": [
+          "greeting",
+          "recommend_recipe",
+          "ingredient_based_recipe",
+          "budget_meal_plan",
+          "dietary_preference",
+          "ingredient_exclusion",
+          "weekly_meal_plan",
+          "nutrition_query",
+          "shopping_list",
+          "meal_plan_adjustment",
+          "help",
+          "goodbye"
+        ],
+        "count": 96,
+        "correct": 71,
+        "incorrect": 25,
+        "accuracy": 0.7395833333333334,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            6,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            6,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7
+          ]
+        ],
+        "macro": {
+          "precision": 0.74864417989418,
+          "recall": 0.7395833333333334,
+          "f1": 0.7404742452536571
+        },
+        "weighted": {
+          "precision": 0.74864417989418,
+          "recall": 0.7395833333333334,
+          "f1": 0.7404742452536571
+        },
+        "per_class": {
+          "greeting": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353,
+            "support": 8
+          },
+          "recommend_recipe": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "support": 8
+          },
+          "ingredient_based_recipe": {
+            "precision": 0.5555555555555556,
+            "recall": 0.625,
+            "f1": 0.5882352941176471,
+            "support": 8
+          },
+          "budget_meal_plan": {
+            "precision": 0.375,
+            "recall": 0.375,
+            "f1": 0.375,
+            "support": 8
+          },
+          "dietary_preference": {
+            "precision": 1.0,
+            "recall": 0.875,
+            "f1": 0.9333333333333333,
+            "support": 8
+          },
+          "ingredient_exclusion": {
+            "precision": 0.8571428571428571,
+            "recall": 0.75,
+            "f1": 0.8,
+            "support": 8
+          },
+          "weekly_meal_plan": {
+            "precision": 0.8571428571428571,
+            "recall": 0.75,
+            "f1": 0.8,
+            "support": 8
+          },
+          "nutrition_query": {
+            "precision": 0.7,
+            "recall": 0.875,
+            "f1": 0.7777777777777778,
+            "support": 8
+          },
+          "shopping_list": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "support": 8
+          },
+          "meal_plan_adjustment": {
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143,
+            "support": 8
+          },
+          "help": {
+            "precision": 0.6666666666666666,
+            "recall": 0.75,
+            "f1": 0.7058823529411765,
+            "support": 8
+          },
+          "goodbye": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "support": 8
+          }
+        }
+      }
+    },
+    {
+      "name": "lower_dropout_48d",
+      "candidate_rationale": "Check whether the larger corpus can support less dropout.",
+      "config": {
+        "max_tokens": 3000,
+        "sequence_length": 24,
+        "embedding_dim": 48,
+        "lstm_units": 32,
+        "dense_units": 32,
+        "dropout": 0.2,
+        "learning_rate": 0.0025,
+        "batch_size": 24,
+        "max_epochs": 45,
+        "patience": 6,
+        "seed": 42
+      },
+      "epochs": 9,
+      "best_epoch": 3,
+      "training_seconds": 8.730984599969815,
+      "training": {
+        "accuracy": 0.9950207471847534,
+        "loss": 0.035469163209199905
+      },
+      "validation": {
+        "loss": 1.1625452041625977,
+        "labels": [
+          "greeting",
+          "recommend_recipe",
+          "ingredient_based_recipe",
+          "budget_meal_plan",
+          "dietary_preference",
+          "ingredient_exclusion",
+          "weekly_meal_plan",
+          "nutrition_query",
+          "shopping_list",
+          "meal_plan_adjustment",
+          "help",
+          "goodbye"
+        ],
+        "count": 96,
+        "correct": 70,
+        "incorrect": 26,
+        "accuracy": 0.7291666666666666,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            4,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            4,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            4,
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            7,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7
+          ]
+        ],
+        "macro": {
+          "precision": 0.7282948532948533,
+          "recall": 0.7291666666666666,
+          "f1": 0.7227013612462528
+        },
+        "weighted": {
+          "precision": 0.7282948532948533,
+          "recall": 0.7291666666666666,
+          "f1": 0.7227013612462528
+        },
+        "per_class": {
+          "greeting": {
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1": 0.9411764705882353,
+            "support": 8
+          },
+          "recommend_recipe": {
+            "precision": 0.625,
+            "recall": 0.625,
+            "f1": 0.625,
+            "support": 8
+          },
+          "ingredient_based_recipe": {
+            "precision": 0.7142857142857143,
+            "recall": 0.625,
+            "f1": 0.6666666666666666,
+            "support": 8
+          },
+          "budget_meal_plan": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285714,
+            "support": 8
+          },
+          "dietary_preference": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "support": 8
+          },
+          "ingredient_exclusion": {
+            "precision": 0.5,
+            "recall": 0.5,
+            "f1": 0.5,
+            "support": 8
+          },
+          "weekly_meal_plan": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285714,
+            "support": 8
+          },
+          "nutrition_query": {
+            "precision": 0.7777777777777778,
+            "recall": 0.875,
+            "f1": 0.8235294117647058,
+            "support": 8
+          },
+          "shopping_list": {
+            "precision": 0.7777777777777778,
+            "recall": 0.875,
+            "f1": 0.8235294117647058,
+            "support": 8
+          },
+          "meal_plan_adjustment": {
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1": 0.7142857142857143,
+            "support": 8
+          },
+          "help": {
+            "precision": 0.6363636363636364,
+            "recall": 0.875,
+            "f1": 0.7368421052631579,
+            "support": 8
+          },
+          "goodbye": {
+            "precision": 0.7777777777777778,
+            "recall": 0.875,
+            "f1": 0.8235294117647058,
+            "support": 8
+          }
+        }
+      }
+    },
+    {
+      "name": "recurrent_48",
+      "candidate_rationale": "Test more recurrent capacity with moderate regularization.",
+      "config": {
+        "max_tokens": 3000,
+        "sequence_length": 24,
+        "embedding_dim": 48,
+        "lstm_units": 48,
+        "dense_units": 48,
+        "dropout": 0.3,
+        "learning_rate": 0.0015,
+        "batch_size": 24,
+        "max_epochs": 45,
+        "patience": 6,
+        "seed": 42
+      },
+      "epochs": 10,
+      "best_epoch": 4,
+      "training_seconds": 9.204163599992171,
+      "training": {
+        "accuracy": 0.9983402490615845,
+        "loss": 0.029940279200673103
+      },
+      "validation": {
+        "loss": 1.1289054155349731,
+        "labels": [
+          "greeting",
+          "recommend_recipe",
+          "ingredient_based_recipe",
+          "budget_meal_plan",
+          "dietary_preference",
+          "ingredient_exclusion",
+          "weekly_meal_plan",
+          "nutrition_query",
+          "shopping_list",
+          "meal_plan_adjustment",
+          "help",
+          "goodbye"
+        ],
+        "count": 96,
+        "correct": 68,
+        "incorrect": 28,
+        "accuracy": 0.7083333333333334,
+        "confusion_matrix": [
+          [
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            4,
+            2,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            5,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6
+          ]
+        ],
+        "macro": {
+          "precision": 0.7776905964405963,
+          "recall": 0.7083333333333334,
+          "f1": 0.711853941981651
+        },
+        "weighted": {
+          "precision": 0.7776905964405963,
+          "recall": 0.7083333333333334,
+          "f1": 0.711853941981651
+        },
+        "per_class": {
+          "greeting": {
+            "precision": 0.7272727272727273,
+            "recall": 1.0,
+            "f1": 0.8421052631578947,
+            "support": 8
+          },
+          "recommend_recipe": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "support": 8
+          },
+          "ingredient_based_recipe": {
+            "precision": 0.875,
+            "recall": 0.875,
+            "f1": 0.875,
+            "support": 8
+          },
+          "budget_meal_plan": {
+            "precision": 0.3888888888888889,
+            "recall": 0.875,
+            "f1": 0.5384615384615384,
+            "support": 8
+          },
+          "dietary_preference": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571428571428571,
+            "support": 8
+          },
+          "ingredient_exclusion": {
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6666666666666666,
+            "support": 8
+          },
+          "weekly_meal_plan": {
+            "precision": 0.8571428571428571,
+            "recall": 0.75,
+            "f1": 0.8,
+            "support": 8
+          },
+          "nutrition_query": {
+            "precision": 0.6363636363636364,
+            "recall": 0.875,
+            "f1": 0.7368421052631579,
+            "support": 8
+          },
+          "shopping_list": {
+            "precision": 0.8,
+            "recall": 0.5,
+            "f1": 0.6153846153846154,
+            "support": 8
+          },
+          "meal_plan_adjustment": {
+            "precision": 0.6666666666666666,
+            "recall": 0.5,
+            "f1": 0.5714285714285714,
+            "support": 8
+          },
+          "help": {
+            "precision": 0.7142857142857143,
+            "recall": 0.625,
+            "f1": 0.6666666666666666,
+            "support": 8
+          },
+          "goodbye": {
+            "precision": 0.6666666666666666,
+            "recall": 0.75,
+            "f1": 0.7058823529411765,
+            "support": 8
+          }
+        }
+      }
+    }
+  ],
+  "validation_errors": [
+    {
+      "sample_id": "b-validation-budget_meal_plan-01-01",
+      "expected": "budget_meal_plan",
+      "predicted": "ingredient_based_recipe"
+    },
+    {
+      "sample_id": "b-validation-budget_meal_plan-02-01",
+      "expected": "budget_meal_plan",
+      "predicted": "ingredient_based_recipe"
+    },
+    {
+      "sample_id": "b-validation-budget_meal_plan-03-01",
+      "expected": "budget_meal_plan",
+      "predicted": "help"
+    },
+    {
+      "sample_id": "b-validation-budget_meal_plan-05-01",
+      "expected": "budget_meal_plan",
+      "predicted": "ingredient_exclusion"
+    },
+    {
+      "sample_id": "b-validation-budget_meal_plan-07-01",
+      "expected": "budget_meal_plan",
+      "predicted": "recommend_recipe"
+    },
+    {
+      "sample_id": "b-validation-dietary_preference-03-01",
+      "expected": "dietary_preference",
+      "predicted": "goodbye"
+    },
+    {
+      "sample_id": "b-validation-goodbye-03-01",
+      "expected": "goodbye",
+      "predicted": "greeting"
+    },
+    {
+      "sample_id": "b-validation-help-02-01",
+      "expected": "help",
+      "predicted": "recommend_recipe"
+    },
+    {
+      "sample_id": "b-validation-help-05-01",
+      "expected": "help",
+      "predicted": "nutrition_query"
+    },
+    {
+      "sample_id": "b-validation-ingredient_based_recipe-02-01",
+      "expected": "ingredient_based_recipe",
+      "predicted": "budget_meal_plan"
+    },
+    {
+      "sample_id": "b-validation-ingredient_based_recipe-05-01",
+      "expected": "ingredient_based_recipe",
+      "predicted": "budget_meal_plan"
+    },
+    {
+      "sample_id": "b-validation-ingredient_based_recipe-08-01",
+      "expected": "ingredient_based_recipe",
+      "predicted": "budget_meal_plan"
+    },
+    {
+      "sample_id": "b-validation-ingredient_exclusion-05-01",
+      "expected": "ingredient_exclusion",
+      "predicted": "nutrition_query"
+    },
+    {
+      "sample_id": "b-validation-ingredient_exclusion-08-01",
+      "expected": "ingredient_exclusion",
+      "predicted": "recommend_recipe"
+    },
+    {
+      "sample_id": "b-validation-meal_plan_adjustment-02-01",
+      "expected": "meal_plan_adjustment",
+      "predicted": "budget_meal_plan"
+    },
+    {
+      "sample_id": "b-validation-meal_plan_adjustment-04-01",
+      "expected": "meal_plan_adjustment",
+      "predicted": "shopping_list"
+    },
+    {
+      "sample_id": "b-validation-meal_plan_adjustment-07-01",
+      "expected": "meal_plan_adjustment",
+      "predicted": "budget_meal_plan"
+    },
+    {
+      "sample_id": "b-validation-nutrition_query-04-01",
+      "expected": "nutrition_query",
+      "predicted": "help"
+    },
+    {
+      "sample_id": "b-validation-recommend_recipe-04-01",
+      "expected": "recommend_recipe",
+      "predicted": "ingredient_based_recipe"
+    },
+    {
+      "sample_id": "b-validation-recommend_recipe-05-01",
+      "expected": "recommend_recipe",
+      "predicted": "help"
+    },
+    {
+      "sample_id": "b-validation-recommend_recipe-06-01",
+      "expected": "recommend_recipe",
+      "predicted": "weekly_meal_plan"
+    },
+    {
+      "sample_id": "b-validation-recommend_recipe-08-01",
+      "expected": "recommend_recipe",
+      "predicted": "nutrition_query"
+    },
+    {
+      "sample_id": "b-validation-shopping_list-06-01",
+      "expected": "shopping_list",
+      "predicted": "ingredient_based_recipe"
+    },
+    {
+      "sample_id": "b-validation-weekly_meal_plan-03-01",
+      "expected": "weekly_meal_plan",
+      "predicted": "meal_plan_adjustment"
+    },
+    {
+      "sample_id": "b-validation-weekly_meal_plan-04-01",
+      "expected": "weekly_meal_plan",
+      "predicted": "recommend_recipe"
+    }
+  ],
+  "reload_max_abs_difference": 0.0
+}

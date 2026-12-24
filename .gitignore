@@ -1,0 +1,54 @@
+# Local environments and Python output
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+/build/
+/dist/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Local tools and operating systems
+.idea/
+.vscode/
+*.swp
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+/.streamlit/secrets.toml
+
+# Local data and outputs
+/data/raw/**
+!/data/raw/.gitkeep
+!/data/raw/intents/
+!/data/raw/intents/intents.csv
+!/data/raw/intents/challenge.csv
+!/data/raw/recipes/
+!/data/raw/recipes/recipes.jsonl
+!/data/raw/intents_v031/
+!/data/raw/intents_v031/train_families.json
+!/data/raw/intents_v031/reserved.json
+/exports/*
+!/exports/.gitkeep
+/versions/*.zip
+/versions/*.zip.sha256
+
+# Private academic source material
+/docs/academic/private/

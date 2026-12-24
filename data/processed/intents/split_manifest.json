@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "challenge": 30,
+    "recipes": 30,
+    "test": 54,
+    "train": 252,
+    "validation": 54
+  },
+  "frozen_test_sha256": "d1b26edc6b4984a0be0b60c2bd779f80fe28dceb77b944c7b49975cbe0686edf",
+  "inputs": {
+    "data/raw/intents/challenge.csv": "1224d9a6e5a30a8b0535a719561cf8d2cf596f4e5e681e0641e8879e594809e7",
+    "data/raw/intents/intents.csv": "d666f1d73a78c54fa24b86c13d9a781e548f8ba44179107218d3b28b96aae70d",
+    "data/raw/recipes/recipes.jsonl": "71167243cf3d8a3454b12dbb53139f4330155610825658bb85e2b788e9a9aff1",
+    "data/reference/dataset_sources.json": "6257c9a33322f5b2e32b31817d0da8df76503039fb1eef8e5a89921756dd5f84",
+    "data/reference/dietary_rules.json": "2caea22528d4269b534d0a3f01dd94e7d0b5670053f7cc9804ac1de2b9309734",
+    "data/reference/ingredient_aliases.json": "eda05ff5bdfa27b0f02cf8234748de793a741eb00bdd7705a4f07a93d29ed5fa",
+    "data/reference/ingredient_prices_mad.csv": "6feace3cb93a300ededc583966e603c2e7cfef6804d09786fca96779a665771b"
+  },
+  "near_duplicate_threshold": 0.84,
+  "outputs": {
+    "data/processed/intents/challenge.csv": "1f7b935689eb91c27a432d065439e6712f7f9059788f1ec7f34f7652ecb55980",
+    "data/processed/intents/intents_clean.csv": "5543b07f36af2a509ad9c9f470ed88edc2dcf15f479de80950fb0d731b1a0e74",
+    "data/processed/intents/label_mapping.json": "3c864e4b679d27285d1ece1f5c30db30a080c496b0fec0108bfe2c74f2ebeede",
+    "data/processed/intents/test.csv": "d1b26edc6b4984a0be0b60c2bd779f80fe28dceb77b944c7b49975cbe0686edf",
+    "data/processed/intents/train.csv": "63aca5dbd1ad3b43d5ee8737616d0aea582aef49c694fd69592e156e43b66fde",
+    "data/processed/intents/validation.csv": "f9e7bbb38b6098d6c425080713ccb156b2cf0112123eb3093b7853cb5ccff6f1",
+    "data/processed/recipes/recipes_clean.jsonl": "d652fc2b48091c5d17714d179adfd411688f0125e730e5c0056742c9500372c5",
+    "evaluation/figures/dataset_splits.svg": "66647d0a27ad2600851a0ba59863f1244baff221c05265223128c860b96689aa",
+    "evaluation/figures/intent_classes.svg": "fb0f8982304c81186c7503f132ec37ab79477ac3517e8afc3762819d28ba8873",
+    "evaluation/figures/recipe_completeness.svg": "4b10dce9b17d1e61ac559e232909230970ebc64e045a2adece0dd7c531100423",
+    "evaluation/figures/text_lengths.svg": "8de84bb118c49678f8ae217036b93019d294f9b994ec32d2cff57068cc8216e6",
+    "evaluation/metrics/dataset_quality.json": "53ba15cc1885407393b8f829d603fbec5c3745907cf73cb751c5556e2888bb3d",
+    "evaluation/metrics/split_statistics.json": "1335baa6c2780683544bd13cfdfb51fb2d5c48862cbb7d617f716d583e305fa3"
+  },
+  "pipeline_version": "0.2.0",
+  "rejections": {
+    "intents": {},
+    "recipes": {}
+  },
+  "requested_proportions": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  },
+  "schema_version": "1.0",
+  "seed": 42,
+  "source_revisions": {
+    "mealora_challenge": "1.0.0",
+    "mealora_intents": "1.0.0",
+    "mealora_recipes": "1.0.0"
+  }
+}

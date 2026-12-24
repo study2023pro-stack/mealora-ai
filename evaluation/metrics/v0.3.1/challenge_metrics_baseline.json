@@ -1,0 +1,36 @@
+{
+  "model_version": "0.3.0",
+  "artifact_sha256": "ccaa42166af82e76529e0f2ee8f2844d4bf2481dcbf88b423a024d986506ae25",
+  "metadata_sha256": "dc1a5393329da3186dad35e2594b00230a7097d5f100814df4dd8ae2a2d5e22a",
+  "dataset_sha256": "5822cf13961a1699a11131e0550e3ba525e524e230301f2941178f7c600161a9",
+  "count": 32,
+  "threshold": 0.6,
+  "classification": {
+    "total": 16,
+    "abstained": 7,
+    "confident": 9,
+    "correct": 6,
+    "incorrect": 3,
+    "accuracy": 0.375,
+    "coverage": 0.5625,
+    "selective_accuracy": 0.6666666666666666,
+    "raw_accuracy": 0.625
+  },
+  "routing": {
+    "clarify": {
+      "total": 6,
+      "abstained": 6,
+      "incorrectly_confident": 0
+    },
+    "unsupported": {
+      "total": 5,
+      "abstained": 5,
+      "incorrectly_confident": 0
+    },
+    "out_of_domain": {
+      "total": 5,
+      "abstained": 5,
+      "incorrectly_confident": 0
+    }
+  }
+}

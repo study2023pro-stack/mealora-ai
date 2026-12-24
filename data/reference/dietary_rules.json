@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "ingredients": {
+    "almond": {
+      "category": "plant",
+      "allergens": [
+        "tree_nuts"
+      ]
+    },
+    "apple": {
+      "category": "plant",
+      "allergens": []
+    },
+    "avocado": {
+      "category": "plant",
+      "allergens": []
+    },
+    "banana": {
+      "category": "plant",
+      "allergens": []
+    },
+    "bell pepper": {
+      "category": "plant",
+      "allergens": []
+    },
+    "bulgur": {
+      "category": "plant",
+      "allergens": [
+        "wheat",
+        "gluten"
+      ]
+    },
+    "cabbage": {
+      "category": "plant",
+      "allergens": []
+    },
+    "canned sardines": {
+      "category": "fish",
+      "allergens": [
+        "fish"
+      ]
+    },
+    "carrot": {
+      "category": "plant",
+      "allergens": []
+    },
+    "chicken breast": {
+      "category": "meat",
+      "allergens": []
+    },
+    "chicken thigh": {
+      "category": "meat",
+      "allergens": []
+    },
+    "cinnamon": {
+      "category": "plant",
+      "allergens": []
+    },
+    "cod fillet": {
+      "category": "fish",
+      "allergens": [
+        "fish"
+      ]
+    },
+    "cooked beet": {
+      "category": "plant",
+      "allergens": []
+    },
+    "cooked black bean": {
+      "category": "plant",
+      "allergens": []
+    },
+    "cooked chickpea": {
+      "category": "plant",
+      "allergens": []
+    },
+    "cooked lentil": {
+      "category": "plant",
+      "allergens": []
+    },
+    "cooked rice": {
+      "category": "plant",
+      "allergens": []
+    },
+    "cooked white bean": {
+      "category": "plant",
+      "allergens": []
+    },
+    "corn": {
+      "category": "plant",
+      "allergens": []
+    },
+    "couscous": {
+      "category": "plant",
+      "allergens": [
+        "wheat",
+        "gluten"
+      ]
+    },
+    "cucumber": {
+      "category": "plant",
+      "allergens": []
+    },
+    "cumin": {
+      "category": "plant",
+      "allergens": []
+    },
+    "date": {
+      "category": "plant",
+      "allergens": []
+    },
+    "dried fig": {
+      "category": "plant",
+      "allergens": []
+    },
+    "egg": {
+      "category": "egg",
+      "allergens": [
+        "egg"
+      ]
+    },
+    "eggplant": {
+      "category": "plant",
+      "allergens": []
+    },
+    "garlic": {
+      "category": "plant",
+      "allergens": []
+    },
+    "ginger": {
+      "category": "plant",
+      "allergens": []
+    },
+    "green olive": {
+      "category": "plant",
+      "allergens": []
+    },
+    "ground beef": {
+      "category": "meat",
+      "allergens": []
+    },
+    "lemon juice": {
+      "category": "plant",
+      "allergens": []
+    },
+    "lime juice": {
+      "category": "plant",
+      "allergens": []
+    },
+    "milk": {
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ]
+    },
+    "millet": {
+      "category": "plant",
+      "allergens": []
+    },
+    "mint": {
+      "category": "plant",
+      "allergens": []
+    },
+    "mushroom": {
+      "category": "plant",
+      "allergens": []
+    },
+    "olive oil": {
+      "category": "plant",
+      "allergens": []
+    },
+    "onion": {
+      "category": "plant",
+      "allergens": []
+    },
+    "orange": {
+      "category": "plant",
+      "allergens": []
+    },
+    "paprika": {
+      "category": "plant",
+      "allergens": []
+    },
+    "parsley": {
+      "category": "plant",
+      "allergens": []
+    },
+    "pea": {
+      "category": "plant",
+      "allergens": []
+    },
+    "peanut butter": {
+      "category": "plant",
+      "allergens": [
+        "peanuts"
+      ]
+    },
+    "pear": {
+      "category": "plant",
+      "allergens": []
+    },
+    "pearl barley": {
+      "category": "plant",
+      "allergens": [
+        "gluten"
+      ]
+    },
+    "plain yogurt": {
+      "category": "dairy",
+      "allergens": [
+        "milk"
+      ]
+    },
+    "potato": {
+      "category": "plant",
+      "allergens": []
+    },
+    "pumpkin": {
+      "category": "plant",
+      "allergens": []
+    },
+    "raisins": {
+      "category": "plant",
+      "allergens": []
+    },
+    "red lentil": {
+      "category": "plant",
+      "allergens": []
+    },
+    "rice noodles": {
+      "category": "plant",
+      "allergens": [
+        "gluten_possible"
+      ]
+    },
+    "rolled oats": {
+      "category": "plant",
+      "allergens": [
+        "gluten_possible"
+      ]
+    },
+    "salt": {
+      "category": "plant",
+      "allergens": []
+    },
+    "sesame seeds": {
+      "category": "plant",
+      "allergens": [
+        "sesame"
+      ]
+    },
+    "spinach": {
+      "category": "plant",
+      "allergens": []
+    },
+    "sweet potato": {
+      "category": "plant",
+      "allergens": []
+    },
+    "tahini": {
+      "category": "plant",
+      "allergens": [
+        "sesame"
+      ]
+    },
+    "tomato": {
+      "category": "plant",
+      "allergens": []
+    },
+    "walnut": {
+      "category": "plant",
+      "allergens": [
+        "tree_nuts"
+      ]
+    },
+    "water": {
+      "category": "plant",
+      "allergens": []
+    },
+    "wheat pasta": {
+      "category": "plant",
+      "allergens": [
+        "wheat",
+        "gluten"
+      ]
+    },
+    "white rice": {
+      "category": "plant",
+      "allergens": []
+    },
+    "whole wheat bread": {
+      "category": "plant",
+      "allergens": [
+        "wheat",
+        "gluten"
+      ]
+    },
+    "zucchini": {
+      "category": "plant",
+      "allergens": []
+    }
+  }
+}
